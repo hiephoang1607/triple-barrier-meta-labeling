@@ -1,0 +1,94 @@
+{
+  "mode": "reduced",
+  "period": {
+    "start": "2012-01-03",
+    "end": "2022-12-30",
+    "trading_days": 2768
+  },
+  "one_way_cost_bps": 5.0,
+  "n_paths": 36,
+  "summary": {
+    "sharpe": {
+      "median": 0.4732,
+      "mean": 0.4224,
+      "std": 0.1867,
+      "p05": 0.1139,
+      "p95": 0.7166,
+      "min": 0.1034,
+      "max": 0.8248
+    },
+    "information_ratio": {
+      "median": -0.7945,
+      "mean": -0.793,
+      "std": 0.0428,
+      "p05": -0.8606,
+      "p95": -0.7309,
+      "min": -0.8722,
+      "max": -0.7213
+    },
+    "max_drawdown": {
+      "median": 0.1826,
+      "mean": 0.1832,
+      "std": 0.0504,
+      "p05": 0.1157,
+      "p95": 0.2593,
+      "min": 0.0987,
+      "max": 0.3267
+    },
+    "net_pnl": {
+      "median": 35918.425,
+      "mean": 35040.3756,
+      "std": 18954.4558,
+      "p05": 5824.175,
+      "p95": 63763.8075,
+      "min": 5029.59,
+      "max": 75439.56
+    },
+    "total_return": {
+      "median": 0.3592,
+      "mean": 0.3504,
+      "std": 0.1895,
+      "p05": 0.0582,
+      "p95": 0.6376,
+      "min": 0.0503,
+      "max": 0.7544
+    }
+  },
+  "counts": {
+    "sharpe_negative": 0,
+    "information_ratio_positive": 0,
+    "net_pnl_negative": 0,
+    "sharpe_at_least_tbl": 3,
+    "sharpe_at_least_buy_and_hold": 0
+  },
+  "tbl_single_path": {
+    "sharpe": 0.633297,
+    "information_ratio": -0.740058,
+    "max_drawdown": 0.175526,
+    "net_pnl": 65692.94,
+    "total_return": 0.656929,
+    "cagr": 0.047045,
+    "volatility": 0.077291,
+    "psr": 0.984332,
+    "n_signals": 637,
+    "n_trades": 633,
+    "hit_rate": 0.406003,
+    "profit_factor": 1.215983,
+    "annual_turnover": 38.446951,
+    "total_costs": 27621.87
+  },
+  "buy_and_hold": {
+    "final_equity": 1041957.32,
+    "total_return": 9.419573,
+    "cagr": 0.237843,
+    "annualized_volatility": 0.291013,
+    "annualized_sharpe": 0.879142,
+    "psr": 0.998128,
+    "max_drawdown": 0.437972
+  },
+  "notes": [
+    "Các path dùng chung dữ liệu nên không phải quan sát độc lập.",
+    "Giai đoạn backtest giống Bước 11, gồm cả phần đầu chưa có sự kiện nào.",
+    "Siêu tham số đã được tune trên toàn bộ dev, nên kết quả vẫn có thể lạc quan."
+  ]
+}

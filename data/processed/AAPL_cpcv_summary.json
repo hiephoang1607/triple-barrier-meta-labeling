@@ -1,0 +1,116 @@
+{
+  "dev_paths": {
+    "n_paths": 36,
+    "period": {
+      "start": "2012-01-03",
+      "end": "2022-12-30",
+      "trading_days": 2768
+    },
+    "sharpe": {
+      "median": 0.4732,
+      "mean": 0.4224,
+      "std": 0.1867,
+      "p05": 0.1139,
+      "p95": 0.7166,
+      "min": 0.1034,
+      "max": 0.8248
+    },
+    "information_ratio": {
+      "median": -0.7945,
+      "mean": -0.793,
+      "std": 0.0428,
+      "p05": -0.8606,
+      "p95": -0.7309,
+      "min": -0.8722,
+      "max": -0.7213
+    },
+    "max_drawdown_median": 0.1826,
+    "counts": {
+      "sharpe_negative": 0,
+      "information_ratio_positive": 0,
+      "net_pnl_negative": 0,
+      "sharpe_at_least_tbl": 3,
+      "sharpe_at_least_buy_and_hold": 0
+    }
+  },
+  "dev_single_path_tbl": {
+    "sharpe": 0.633297,
+    "max_drawdown": 0.175526,
+    "deflated_sharpe": 0.305647,
+    "information_ratio": -0.740058
+  },
+  "dev_buy_and_hold_sharpe": 0.879142,
+  "oos_2023_2025": {
+    "source": "Bước 11, không chạy lại",
+    "sharpe": 0.289906,
+    "sharpe_ci95": [
+      -0.85,
+      1.43
+    ],
+    "information_ratio": -1.065177,
+    "max_drawdown": 0.143921,
+    "total_return": 0.056697,
+    "deflated_sharpe": 0.015237,
+    "n_trials_counted": 146,
+    "buy_and_hold_sharpe": 1.112572,
+    "buy_and_hold_total_return": 1.12666,
+    "dev_paths_with_lower_or_equal_sharpe": 11,
+    "dev_paths_with_lower_or_equal_ir": 0
+  },
+  "cscv": {
+    "n_configs": 24,
+    "n_combinations": 12870,
+    "pbo": {
+      "median": 0.5075,
+      "mean": 0.5323,
+      "min": 0.0667,
+      "max": 0.8657
+    },
+    "paths_with_pbo_below_5pct": 0,
+    "overfitting_ratio_median": 2.3301,
+    "sharpe_train_median": 0.935,
+    "sharpe_test_median": 0.3831
+  },
+  "embargo_comparison": {
+    "primary_auc_test": {
+      "base": 0.5398,
+      "longer_embargo": 0.5392,
+      "change": -0.0006,
+      "placebo_change_p05": -0.0019,
+      "placebo_change_p95": 0.0014,
+      "outside_placebo_range": false,
+      "longer_embargo_full_retrain": 0.5402,
+      "change_full_retrain": 0.0005
+    },
+    "meta_auc_test": {
+      "base": 0.5377,
+      "longer_embargo": 0.541,
+      "change": 0.0033,
+      "placebo_change_p05": -0.0071,
+      "placebo_change_p95": 0.0105,
+      "outside_placebo_range": false,
+      "longer_embargo_full_retrain": 0.534,
+      "change_full_retrain": -0.0037
+    },
+    "sharpe": {
+      "base": 0.448,
+      "longer_embargo": 0.3601,
+      "change": -0.0879,
+      "placebo_change_p05": -0.1597,
+      "placebo_change_p95": 0.0449,
+      "outside_placebo_range": false,
+      "longer_embargo_full_retrain": 0.4309,
+      "change_full_retrain": -0.0171
+    }
+  },
+  "targets": {
+    "pbo_below_5pct": false,
+    "overfitting_ratio_below_1_05": false
+  },
+  "notes": [
+    "Các path dùng chung dữ liệu nên không phải quan sát độc lập.",
+    "Sharpe OOS chỉ dựa trên khoảng 3 năm nên khoảng tin cậy rất rộng.",
+    "Siêu tham số đã được tune trên toàn bộ dev, nên kết quả dev vẫn có thể lạc quan.",
+    "Đề không định nghĩa overfitting ratio; ở đây là trung vị của Sharpe train / Sharpe test."
+  ]
+}

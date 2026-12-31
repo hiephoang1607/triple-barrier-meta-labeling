@@ -1,0 +1,158 @@
+{
+  "methods": {
+    "dynamic_fixed": "Động, dự báo cố định",
+    "dynamic_update": "Động, dự báo cập nhật"
+  },
+  "full_size_fraction": 0.083333,
+  "max_concurrent_positions": 12,
+  "step_size": 0.01,
+  "w": 0.432133,
+  "w_calibration": {
+    "divergence_sigma": 2.0,
+    "bet_size": 0.95
+  },
+  "one_way_cost_bps": 5.0,
+  "period": {
+    "start": "2012-01-03",
+    "end": "2022-12-30",
+    "trading_days": 2768
+  },
+  "n_paths": 36,
+  "entry_size_statistics": {
+    "dynamic_fixed": {
+      "share_of_meta_trades_taken": 0.9862,
+      "median_size": 0.17,
+      "max_size": 0.55,
+      "median_resizes_per_trade": 1.55
+    },
+    "dynamic_update": {
+      "share_of_meta_trades_taken": 0.9862,
+      "median_size": 0.17,
+      "max_size": 0.55,
+      "median_resizes_per_trade": 2.0
+    }
+  },
+  "summary": {
+    "fixed": {
+      "net_pnl": {
+        "median": 982.27,
+        "p05": 237.225,
+        "p95": 1617.3475
+      },
+      "sharpe": {
+        "median": 0.48065,
+        "p05": 0.116142,
+        "p95": 0.718167
+      },
+      "max_drawdown": {
+        "median": 0.005843,
+        "p05": 0.003615,
+        "p95": 0.008725
+      },
+      "annual_turnover": {
+        "median": 0.865679,
+        "p05": 0.610701,
+        "p95": 1.092694
+      },
+      "avg_gross_exposure": {
+        "median": 0.004549,
+        "p05": 0.003157,
+        "p95": 0.005596
+      },
+      "avg_active_bets": {
+        "median": 0.452673,
+        "p05": 0.314216,
+        "p95": 0.55681
+      }
+    },
+    "dynamic_fixed": {
+      "net_pnl": {
+        "median": 2093.765,
+        "p05": 256.7075,
+        "p95": 3294.5825
+      },
+      "sharpe": {
+        "median": 0.495092,
+        "p05": 0.056402,
+        "p95": 0.742268
+      },
+      "max_drawdown": {
+        "median": 0.009817,
+        "p05": 0.005991,
+        "p95": 0.016224
+      },
+      "annual_turnover": {
+        "median": 2.846681,
+        "p05": 1.969258,
+        "p95": 3.914891
+      },
+      "avg_gross_exposure": {
+        "median": 0.005694,
+        "p05": 0.003785,
+        "p95": 0.007613
+      },
+      "avg_active_bets": {
+        "median": 0.239342,
+        "p05": 0.17332,
+        "p95": 0.300578
+      }
+    },
+    "dynamic_update": {
+      "net_pnl": {
+        "median": 975.335,
+        "p05": -50.395,
+        "p95": 2134.12
+      },
+      "sharpe": {
+        "median": 0.30279,
+        "p05": -0.016529,
+        "p95": 0.69134
+      },
+      "max_drawdown": {
+        "median": 0.010066,
+        "p05": 0.004761,
+        "p95": 0.017325
+      },
+      "annual_turnover": {
+        "median": 1.390906,
+        "p05": 0.836976,
+        "p95": 2.100536
+      },
+      "avg_gross_exposure": {
+        "median": 0.006157,
+        "p05": 0.003784,
+        "p95": 0.009515
+      },
+      "avg_active_bets": {
+        "median": 0.4375,
+        "p05": 0.309158,
+        "p95": 0.555004
+      }
+    }
+  },
+  "median_total_costs": {
+    "fixed": 478.83,
+    "dynamic_fixed": 1578.1,
+    "dynamic_update": 766.38
+  },
+  "versus_baseline": {
+    "dynamic_fixed": {
+      "paths_sharpe_above_baseline": 23,
+      "paths_pnl_above_baseline": 34,
+      "paths_with_loss": 2,
+      "median_sharpe_change": 0.0393
+    },
+    "dynamic_update": {
+      "paths_sharpe_above_baseline": 5,
+      "paths_pnl_above_baseline": 19,
+      "paths_with_loss": 2,
+      "median_sharpe_change": -0.1419
+    }
+  },
+  "notes": [
+    "PnL thô phụ thuộc vào lượng vốn dùng, nên chưa kết luận được cách nào tốt hơn từ PnL thô.",
+    "Các path dùng chung dữ liệu nên không phải quan sát độc lập.",
+    "Đổi size bằng lệnh thị trường tại giá mở cửa phiên sau, không dùng lệnh giới hạn như trong sách.",
+    "Chưa có ngưỡng chặn các lần đổi size nhỏ. Phần đó thuộc Bước 29 (kiểm soát turnover)."
+  ]
+}

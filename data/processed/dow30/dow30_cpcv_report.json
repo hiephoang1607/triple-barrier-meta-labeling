@@ -1,0 +1,2202 @@
+{
+  "mode": "pilot",
+  "one_way_cost_bps": 5.0,
+  "tickers": {
+    "AAPL": {
+      "fingerprint": "7d82f43c28a4",
+      "dev_events": 580,
+      "period": {
+        "start": "2017-03-01",
+        "end": "2022-12-30",
+        "trading_days": 1471
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": 0.4137,
+          "mean": 0.3745,
+          "std": 0.3273,
+          "p05": -0.0267,
+          "p95": 0.7332,
+          "min": -0.0974,
+          "max": 0.7886
+        },
+        "information_ratio": {
+          "median": -0.8154,
+          "mean": -0.8265,
+          "std": 0.073,
+          "p05": -0.9203,
+          "p95": -0.753,
+          "min": -0.9403,
+          "max": -0.7428
+        },
+        "max_drawdown": {
+          "median": 0.1481,
+          "mean": 0.1511,
+          "std": 0.037,
+          "p05": 0.11,
+          "p95": 0.1958,
+          "min": 0.1042,
+          "max": 0.2031
+        },
+        "net_pnl": {
+          "median": 21081.12,
+          "mean": 18631.95,
+          "std": 16155.7147,
+          "p05": -1964.126,
+          "p95": 35029.712,
+          "min": -5810.66,
+          "max": 36893.76
+        },
+        "total_return": {
+          "median": 0.2108,
+          "mean": 0.1863,
+          "std": 0.1616,
+          "p05": -0.0196,
+          "p95": 0.3503,
+          "min": -0.0581,
+          "max": 0.3689
+        }
+      },
+      "n_trades_median": 339.0,
+      "paths_sharpe_negative": 1,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 400805.96,
+        "total_return": 3.00806,
+        "cagr": 0.268498,
+        "annualized_volatility": 0.316822,
+        "annualized_sharpe": 0.909454,
+        "psr": 0.985688,
+        "max_drawdown": 0.385159
+      },
+      "primary_auc_test_mean": 0.5458,
+      "meta_auc_test_mean": 0.5581,
+      "seconds_per_split_mean": 245.7
+    },
+    "AMGN": {
+      "fingerprint": "424f47a6ffb5",
+      "dev_events": 480,
+      "period": {
+        "start": "2017-06-27",
+        "end": "2022-12-30",
+        "trading_days": 1389
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": 0.0926,
+          "mean": 0.0032,
+          "std": 0.2338,
+          "p05": -0.2941,
+          "p95": 0.2283,
+          "min": -0.3361,
+          "max": 0.2521
+        },
+        "information_ratio": {
+          "median": -0.5327,
+          "mean": -0.5535,
+          "std": 0.0346,
+          "p05": -0.5918,
+          "p95": -0.5238,
+          "min": -0.5921,
+          "max": -0.5222
+        },
+        "max_drawdown": {
+          "median": 0.098,
+          "mean": 0.1076,
+          "std": 0.0322,
+          "p05": 0.0765,
+          "p95": 0.1497,
+          "min": 0.0721,
+          "max": 0.1581
+        },
+        "net_pnl": {
+          "median": 1765.34,
+          "mean": -570.146,
+          "std": 5276.7809,
+          "p05": -7077.37,
+          "p95": 4540.816,
+          "min": -7789.0,
+          "max": 5100.1
+        },
+        "total_return": {
+          "median": 0.0177,
+          "mean": -0.0057,
+          "std": 0.0528,
+          "p05": -0.0708,
+          "p95": 0.0454,
+          "min": -0.0779,
+          "max": 0.051
+        }
+      },
+      "n_trades_median": 147.0,
+      "paths_sharpe_negative": 2,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 178275.48,
+        "total_return": 0.782755,
+        "cagr": 0.110592,
+        "annualized_volatility": 0.250548,
+        "annualized_sharpe": 0.543393,
+        "psr": 0.900387,
+        "max_drawdown": 0.245339
+      },
+      "primary_auc_test_mean": 0.515,
+      "meta_auc_test_mean": 0.5182,
+      "seconds_per_split_mean": 283.9
+    },
+    "AMZN": {
+      "fingerprint": "04f7e51fcbdd",
+      "dev_events": 551,
+      "period": {
+        "start": "2017-06-27",
+        "end": "2022-12-30",
+        "trading_days": 1389
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": 0.3675,
+          "mean": 0.3927,
+          "std": 0.104,
+          "p05": 0.2857,
+          "p95": 0.5021,
+          "min": 0.2783,
+          "max": 0.5027
+        },
+        "information_ratio": {
+          "median": -0.3144,
+          "mean": -0.3343,
+          "std": 0.0325,
+          "p05": -0.3708,
+          "p95": -0.3062,
+          "min": -0.3715,
+          "max": -0.3044
+        },
+        "max_drawdown": {
+          "median": 0.1607,
+          "mean": 0.165,
+          "std": 0.0341,
+          "p05": 0.1364,
+          "p95": 0.2101,
+          "min": 0.1361,
+          "max": 0.2199
+        },
+        "net_pnl": {
+          "median": 20706.61,
+          "mean": 20209.602,
+          "std": 6900.5793,
+          "p05": 13161.2,
+          "p95": 27931.796,
+          "min": 13062.74,
+          "max": 28645.12
+        },
+        "total_return": {
+          "median": 0.2071,
+          "mean": 0.2021,
+          "std": 0.069,
+          "p05": 0.1316,
+          "p95": 0.2793,
+          "min": 0.1306,
+          "max": 0.2865
+        }
+      },
+      "n_trades_median": 405.0,
+      "paths_sharpe_negative": 0,
+      "paths_beating_buy_and_hold": 2,
+      "buy_and_hold": {
+        "final_equity": 169494.03,
+        "total_return": 0.69494,
+        "cagr": 0.10046,
+        "annualized_volatility": 0.34912,
+        "annualized_sharpe": 0.448437,
+        "psr": 0.854139,
+        "max_drawdown": 0.561453
+      },
+      "primary_auc_test_mean": 0.5475,
+      "meta_auc_test_mean": 0.5264,
+      "seconds_per_split_mean": 147.3
+    },
+    "AXP": {
+      "fingerprint": "93fb9883536c",
+      "dev_events": 541,
+      "period": {
+        "start": "2017-06-28",
+        "end": "2022-12-30",
+        "trading_days": 1388
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.1818,
+          "mean": -0.0959,
+          "std": 0.1267,
+          "p05": -0.1923,
+          "p95": 0.0443,
+          "min": -0.1927,
+          "max": 0.0452
+        },
+        "information_ratio": {
+          "median": -0.5154,
+          "mean": -0.5038,
+          "std": 0.0289,
+          "p05": -0.5315,
+          "p95": -0.4688,
+          "min": -0.5336,
+          "max": -0.4657
+        },
+        "max_drawdown": {
+          "median": 0.1718,
+          "mean": 0.2075,
+          "std": 0.058,
+          "p05": 0.16,
+          "p95": 0.2759,
+          "min": 0.1584,
+          "max": 0.2796
+        },
+        "net_pnl": {
+          "median": -9368.2,
+          "mean": -6277.242,
+          "std": 5966.5967,
+          "p05": -11403.978,
+          "p95": 348.266,
+          "min": -11534.6,
+          "max": 447.75
+        },
+        "total_return": {
+          "median": -0.0937,
+          "mean": -0.0628,
+          "std": 0.0597,
+          "p05": -0.114,
+          "p95": 0.0035,
+          "min": -0.1153,
+          "max": 0.0045
+        }
+      },
+      "n_trades_median": 329.0,
+      "paths_sharpe_negative": 3,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 191336.07,
+        "total_return": 0.913361,
+        "cagr": 0.125024,
+        "annualized_volatility": 0.35903,
+        "annualized_sharpe": 0.50499,
+        "psr": 0.886046,
+        "max_drawdown": 0.496385
+      },
+      "primary_auc_test_mean": 0.4895,
+      "meta_auc_test_mean": 0.4995,
+      "seconds_per_split_mean": 59.5
+    },
+    "BA": {
+      "fingerprint": "8828510cf859",
+      "dev_events": 533,
+      "period": {
+        "start": "2017-06-29",
+        "end": "2022-12-30",
+        "trading_days": 1387
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": 0.0603,
+          "mean": 0.071,
+          "std": 0.1382,
+          "p05": -0.0625,
+          "p95": 0.248,
+          "min": -0.0833,
+          "max": 0.2942
+        },
+        "information_ratio": {
+          "median": -0.2238,
+          "mean": -0.2255,
+          "std": 0.0331,
+          "p05": -0.263,
+          "p95": -0.1861,
+          "min": -0.2697,
+          "max": -0.1776
+        },
+        "max_drawdown": {
+          "median": 0.2751,
+          "mean": 0.2747,
+          "std": 0.0508,
+          "p05": 0.2136,
+          "p95": 0.3316,
+          "min": 0.203,
+          "max": 0.3395
+        },
+        "net_pnl": {
+          "median": -1260.56,
+          "mean": -260.838,
+          "std": 10206.5395,
+          "p05": -9840.59,
+          "p95": 12965.232,
+          "min": -11206.74,
+          "max": 16429.02
+        },
+        "total_return": {
+          "median": -0.0126,
+          "mean": -0.0026,
+          "std": 0.1021,
+          "p05": -0.0984,
+          "p95": 0.1297,
+          "min": -0.1121,
+          "max": 0.1643
+        }
+      },
+      "n_trades_median": 379.0,
+      "paths_sharpe_negative": 1,
+      "paths_beating_buy_and_hold": 1,
+      "buy_and_hold": {
+        "final_equity": 101221.41,
+        "total_return": 0.012214,
+        "cagr": 0.002208,
+        "annualized_volatility": 0.488533,
+        "annualized_sharpe": 0.248938,
+        "psr": 0.720649,
+        "max_drawdown": 0.779201
+      },
+      "primary_auc_test_mean": 0.5262,
+      "meta_auc_test_mean": 0.5059,
+      "seconds_per_split_mean": 55.5
+    },
+    "CAT": {
+      "fingerprint": "24acfdcbc3bb",
+      "dev_events": 522,
+      "period": {
+        "start": "2017-06-28",
+        "end": "2022-12-30",
+        "trading_days": 1388
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": 0.2062,
+          "mean": 0.2431,
+          "std": 0.1434,
+          "p05": 0.1095,
+          "p95": 0.3986,
+          "min": 0.1089,
+          "max": 0.4016
+        },
+        "information_ratio": {
+          "median": -0.6416,
+          "mean": -0.6467,
+          "std": 0.0214,
+          "p05": -0.6684,
+          "p95": -0.6217,
+          "min": -0.6688,
+          "max": -0.6175
+        },
+        "max_drawdown": {
+          "median": 0.1103,
+          "mean": 0.1246,
+          "std": 0.0296,
+          "p05": 0.1007,
+          "p95": 0.1638,
+          "min": 0.0998,
+          "max": 0.1702
+        },
+        "net_pnl": {
+          "median": 7381.45,
+          "mean": 8509.038,
+          "std": 5796.9422,
+          "p05": 3055.096,
+          "p95": 15314.844,
+          "min": 3014.2,
+          "max": 15881.12
+        },
+        "total_return": {
+          "median": 0.0738,
+          "mean": 0.0851,
+          "std": 0.058,
+          "p05": 0.0306,
+          "p95": 0.1531,
+          "min": 0.0301,
+          "max": 0.1588
+        }
+      },
+      "n_trades_median": 264.0,
+      "paths_sharpe_negative": 0,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 261841.95,
+        "total_return": 1.618419,
+        "cagr": 0.190961,
+        "annualized_volatility": 0.322269,
+        "annualized_sharpe": 0.704285,
+        "psr": 0.949283,
+        "max_drawdown": 0.433589
+      },
+      "primary_auc_test_mean": 0.5245,
+      "meta_auc_test_mean": 0.5148,
+      "seconds_per_split_mean": 258.3
+    },
+    "CRM": {
+      "fingerprint": "bc0042560c31",
+      "dev_events": 526,
+      "period": {
+        "start": "2017-06-29",
+        "end": "2022-12-30",
+        "trading_days": 1387
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.092,
+          "mean": -0.1539,
+          "std": 0.2071,
+          "p05": -0.3846,
+          "p95": 0.0608,
+          "min": -0.3944,
+          "max": 0.0807
+        },
+        "information_ratio": {
+          "median": -0.3934,
+          "mean": -0.4233,
+          "std": 0.0588,
+          "p05": -0.488,
+          "p95": -0.3684,
+          "min": -0.489,
+          "max": -0.3641
+        },
+        "max_drawdown": {
+          "median": 0.18,
+          "mean": 0.2125,
+          "std": 0.0497,
+          "p05": 0.1749,
+          "p95": 0.2757,
+          "min": 0.1742,
+          "max": 0.2826
+        },
+        "net_pnl": {
+          "median": -6102.66,
+          "mean": -10312.084,
+          "std": 11349.2766,
+          "p05": -23091.16,
+          "p95": 896.862,
+          "min": -23603.18,
+          "max": 1765.27
+        },
+        "total_return": {
+          "median": -0.061,
+          "mean": -0.1031,
+          "std": 0.1135,
+          "p05": -0.2309,
+          "p95": 0.009,
+          "min": -0.236,
+          "max": 0.0177
+        }
+      },
+      "n_trades_median": 308.0,
+      "paths_sharpe_negative": 4,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 151196.49,
+        "total_return": 0.511965,
+        "cagr": 0.078004,
+        "annualized_volatility": 0.375698,
+        "annualized_sharpe": 0.386417,
+        "psr": 0.819213,
+        "max_drawdown": 0.586172
+      },
+      "primary_auc_test_mean": 0.5209,
+      "meta_auc_test_mean": 0.4882,
+      "seconds_per_split_mean": 49.1
+    },
+    "CSCO": {
+      "fingerprint": "41293657e442",
+      "dev_events": 517,
+      "period": {
+        "start": "2017-06-02",
+        "end": "2022-12-30",
+        "trading_days": 1406
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.3131,
+          "mean": -0.3441,
+          "std": 0.2649,
+          "p05": -0.5983,
+          "p95": -0.0207,
+          "min": -0.6004,
+          "max": 0.0381
+        },
+        "information_ratio": {
+          "median": -0.6044,
+          "mean": -0.6144,
+          "std": 0.0732,
+          "p05": -0.6872,
+          "p95": -0.5286,
+          "min": -0.6877,
+          "max": -0.516
+        },
+        "max_drawdown": {
+          "median": 0.2089,
+          "mean": 0.2008,
+          "std": 0.0654,
+          "p05": 0.1271,
+          "p95": 0.2689,
+          "min": 0.1221,
+          "max": 0.2727
+        },
+        "net_pnl": {
+          "median": -12211.66,
+          "mean": -13485.186,
+          "std": 9899.4783,
+          "p05": -23125.374,
+          "p95": -1688.488,
+          "min": -23140.18,
+          "max": 188.5
+        },
+        "total_return": {
+          "median": -0.1221,
+          "mean": -0.1349,
+          "std": 0.099,
+          "p05": -0.2313,
+          "p95": -0.0169,
+          "min": -0.2314,
+          "max": 0.0019
+        }
+      },
+      "n_trades_median": 230.0,
+      "paths_sharpe_negative": 4,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 176637.24,
+        "total_return": 0.766372,
+        "cagr": 0.10735,
+        "annualized_volatility": 0.281193,
+        "annualized_sharpe": 0.5041,
+        "psr": 0.88114,
+        "max_drawdown": 0.419511
+      },
+      "primary_auc_test_mean": 0.5148,
+      "meta_auc_test_mean": 0.4983,
+      "seconds_per_split_mean": 52.1
+    },
+    "CVX": {
+      "fingerprint": "5deec2edc6c9",
+      "dev_events": 537,
+      "period": {
+        "start": "2017-05-16",
+        "end": "2022-12-30",
+        "trading_days": 1418
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.6491,
+          "mean": -0.7379,
+          "std": 0.6258,
+          "p05": -1.4404,
+          "p95": -0.014,
+          "min": -1.5065,
+          "max": 0.0958
+        },
+        "information_ratio": {
+          "median": -0.7458,
+          "mean": -0.7412,
+          "std": 0.114,
+          "p05": -0.842,
+          "p95": -0.5937,
+          "min": -0.8434,
+          "max": -0.5627
+        },
+        "max_drawdown": {
+          "median": 0.2832,
+          "mean": 0.3067,
+          "std": 0.0955,
+          "p05": 0.1939,
+          "p95": 0.4059,
+          "min": 0.172,
+          "max": 0.4109
+        },
+        "net_pnl": {
+          "median": -24850.82,
+          "mean": -24836.93,
+          "std": 17206.934,
+          "p05": -40383.338,
+          "p95": -2541.908,
+          "min": -41086.18,
+          "max": 2655.38
+        },
+        "total_return": {
+          "median": -0.2485,
+          "mean": -0.2484,
+          "std": 0.1721,
+          "p05": -0.4038,
+          "p95": -0.0254,
+          "min": -0.4109,
+          "max": 0.0266
+        }
+      },
+      "n_trades_median": 276.0,
+      "paths_sharpe_negative": 4,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 213866.94,
+        "total_return": 1.138669,
+        "cagr": 0.144647,
+        "annualized_volatility": 0.338642,
+        "annualized_sharpe": 0.569795,
+        "psr": 0.909754,
+        "max_drawdown": 0.557739
+      },
+      "primary_auc_test_mean": 0.4515,
+      "meta_auc_test_mean": 0.4834,
+      "seconds_per_split_mean": 51.2
+    },
+    "DIS": {
+      "fingerprint": "b70acc6c1e42",
+      "dev_events": 520,
+      "period": {
+        "start": "2017-05-16",
+        "end": "2022-12-30",
+        "trading_days": 1418
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.9618,
+          "mean": -0.9231,
+          "std": 0.3273,
+          "p05": -1.2602,
+          "p95": -0.5079,
+          "min": -1.3123,
+          "max": -0.4166
+        },
+        "information_ratio": {
+          "median": -0.2888,
+          "mean": -0.2649,
+          "std": 0.0858,
+          "p05": -0.3385,
+          "p95": -0.1543,
+          "min": -0.3388,
+          "max": -0.1374
+        },
+        "max_drawdown": {
+          "median": 0.4488,
+          "mean": 0.3755,
+          "std": 0.1101,
+          "p05": 0.2469,
+          "p95": 0.4589,
+          "min": 0.2412,
+          "max": 0.4589
+        },
+        "net_pnl": {
+          "median": -36350.58,
+          "mean": -32322.786,
+          "std": 11292.9483,
+          "p05": -41692.352,
+          "p95": -17566.24,
+          "min": -41753.57,
+          "max": -15256.3
+        },
+        "total_return": {
+          "median": -0.3635,
+          "mean": -0.3232,
+          "std": 0.1129,
+          "p05": -0.4169,
+          "p95": -0.1757,
+          "min": -0.4175,
+          "max": -0.1526
+        }
+      },
+      "n_trades_median": 353.0,
+      "paths_sharpe_negative": 5,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 83093.16,
+        "total_return": -0.169068,
+        "cagr": -0.032378,
+        "annualized_volatility": 0.313611,
+        "annualized_sharpe": 0.051203,
+        "psr": 0.548354,
+        "max_drawdown": 0.583131
+      },
+      "primary_auc_test_mean": 0.4561,
+      "meta_auc_test_mean": 0.4713,
+      "seconds_per_split_mean": 56.0
+    },
+    "GOOGL": {
+      "fingerprint": "a3ab660d0613",
+      "dev_events": 553,
+      "period": {
+        "start": "2017-05-16",
+        "end": "2022-12-30",
+        "trading_days": 1418
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.1034,
+          "mean": -0.174,
+          "std": 0.2746,
+          "p05": -0.4635,
+          "p95": 0.1472,
+          "min": -0.4791,
+          "max": 0.2075
+        },
+        "information_ratio": {
+          "median": -0.5647,
+          "mean": -0.5668,
+          "std": 0.0592,
+          "p05": -0.6248,
+          "p95": -0.4924,
+          "min": -0.6276,
+          "max": -0.478
+        },
+        "max_drawdown": {
+          "median": 0.137,
+          "mean": 0.1513,
+          "std": 0.0543,
+          "p05": 0.0956,
+          "p95": 0.2158,
+          "min": 0.0908,
+          "max": 0.2218
+        },
+        "net_pnl": {
+          "median": -6723.59,
+          "mean": -7135.414,
+          "std": 10240.4769,
+          "p05": -17994.536,
+          "p95": 5427.248,
+          "min": -19013.01,
+          "max": 7718.69
+        },
+        "total_return": {
+          "median": -0.0672,
+          "mean": -0.0714,
+          "std": 0.1024,
+          "p05": -0.1799,
+          "p95": 0.0543,
+          "min": -0.1901,
+          "max": 0.0772
+        }
+      },
+      "n_trades_median": 211.0,
+      "paths_sharpe_negative": 4,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 183043.77,
+        "total_return": 0.830438,
+        "cagr": 0.113422,
+        "annualized_volatility": 0.300819,
+        "annualized_sharpe": 0.507746,
+        "psr": 0.885279,
+        "max_drawdown": 0.4432
+      },
+      "primary_auc_test_mean": 0.4921,
+      "meta_auc_test_mean": 0.5142,
+      "seconds_per_split_mean": 59.7
+    },
+    "GS": {
+      "fingerprint": "ec33e77b222f",
+      "dev_events": 552,
+      "period": {
+        "start": "2017-05-17",
+        "end": "2022-12-30",
+        "trading_days": 1417
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": 0.0671,
+          "mean": 0.0721,
+          "std": 0.3052,
+          "p05": -0.2276,
+          "p95": 0.463,
+          "min": -0.2575,
+          "max": 0.5521
+        },
+        "information_ratio": {
+          "median": -0.4386,
+          "mean": -0.4422,
+          "std": 0.0574,
+          "p05": -0.505,
+          "p95": -0.3724,
+          "min": -0.5142,
+          "max": -0.3573
+        },
+        "max_drawdown": {
+          "median": 0.1821,
+          "mean": 0.1796,
+          "std": 0.0527,
+          "p05": 0.1128,
+          "p95": 0.2315,
+          "min": 0.1003,
+          "max": 0.2348
+        },
+        "net_pnl": {
+          "median": 1270.36,
+          "mean": 1560.144,
+          "std": 10947.2485,
+          "p05": -9289.024,
+          "p95": 15561.5,
+          "min": -10522.15,
+          "max": 18799.49
+        },
+        "total_return": {
+          "median": 0.0127,
+          "mean": 0.0156,
+          "std": 0.1095,
+          "p05": -0.0929,
+          "p95": 0.1556,
+          "min": -0.1052,
+          "max": 0.188
+        }
+      },
+      "n_trades_median": 237.0,
+      "paths_sharpe_negative": 2,
+      "paths_beating_buy_and_hold": 1,
+      "buy_and_hold": {
+        "final_equity": 170031.19,
+        "total_return": 0.700312,
+        "cagr": 0.098999,
+        "annualized_volatility": 0.318395,
+        "annualized_sharpe": 0.455498,
+        "psr": 0.860275,
+        "max_drawdown": 0.487488
+      },
+      "primary_auc_test_mean": 0.5396,
+      "meta_auc_test_mean": 0.5054,
+      "seconds_per_split_mean": 62.0
+    },
+    "HD": {
+      "fingerprint": "e0a2c9a31fe8",
+      "dev_events": 561,
+      "period": {
+        "start": "2017-05-16",
+        "end": "2022-12-30",
+        "trading_days": 1418
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.1564,
+          "mean": -0.1527,
+          "std": 0.2463,
+          "p05": -0.4106,
+          "p95": 0.0978,
+          "min": -0.4194,
+          "max": 0.1002
+        },
+        "information_ratio": {
+          "median": -0.7333,
+          "mean": -0.7168,
+          "std": 0.0561,
+          "p05": -0.7722,
+          "p95": -0.6475,
+          "min": -0.7768,
+          "max": -0.6392
+        },
+        "max_drawdown": {
+          "median": 0.1665,
+          "mean": 0.1477,
+          "std": 0.0394,
+          "p05": 0.0941,
+          "p95": 0.179,
+          "min": 0.083,
+          "max": 0.1814
+        },
+        "net_pnl": {
+          "median": -5878.95,
+          "mean": -5305.6,
+          "std": 7139.3066,
+          "p05": -13017.356,
+          "p95": 2021.926,
+          "min": -13540.3,
+          "max": 2097.6
+        },
+        "total_return": {
+          "median": -0.0588,
+          "mean": -0.0531,
+          "std": 0.0714,
+          "p05": -0.1302,
+          "p95": 0.0202,
+          "min": -0.1354,
+          "max": 0.021
+        }
+      },
+      "n_trades_median": 199.0,
+      "paths_sharpe_negative": 3,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 225626.38,
+        "total_return": 1.256264,
+        "cagr": 0.155587,
+        "annualized_volatility": 0.275057,
+        "annualized_sharpe": 0.665351,
+        "psr": 0.937944,
+        "max_drawdown": 0.379937
+      },
+      "primary_auc_test_mean": 0.5313,
+      "meta_auc_test_mean": 0.5416,
+      "seconds_per_split_mean": 57.0
+    },
+    "HON": {
+      "fingerprint": "261c15141968",
+      "dev_events": 536,
+      "period": {
+        "start": "2017-06-27",
+        "end": "2022-12-30",
+        "trading_days": 1389
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.2296,
+          "mean": -0.3261,
+          "std": 0.2348,
+          "p05": -0.649,
+          "p95": -0.175,
+          "min": -0.7381,
+          "max": -0.1682
+        },
+        "information_ratio": {
+          "median": -0.6305,
+          "mean": -0.6484,
+          "std": 0.0613,
+          "p05": -0.732,
+          "p95": -0.6027,
+          "min": -0.7529,
+          "max": -0.6012
+        },
+        "max_drawdown": {
+          "median": 0.1711,
+          "mean": 0.1847,
+          "std": 0.0546,
+          "p05": 0.1411,
+          "p95": 0.2573,
+          "min": 0.135,
+          "max": 0.2784
+        },
+        "net_pnl": {
+          "median": -10277.79,
+          "mean": -12806.314,
+          "std": 8486.4659,
+          "p05": -24397.63,
+          "p95": -6953.502,
+          "min": -27575.01,
+          "max": -6758.95
+        },
+        "total_return": {
+          "median": -0.1028,
+          "mean": -0.1281,
+          "std": 0.0849,
+          "p05": -0.244,
+          "p95": -0.0695,
+          "min": -0.2757,
+          "max": -0.0676
+        }
+      },
+      "n_trades_median": 343.0,
+      "paths_sharpe_negative": 5,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 185814.32,
+        "total_return": 0.858143,
+        "cagr": 0.118968,
+        "annualized_volatility": 0.26121,
+        "annualized_sharpe": 0.56094,
+        "psr": 0.905984,
+        "max_drawdown": 0.430103
+      },
+      "primary_auc_test_mean": 0.5059,
+      "meta_auc_test_mean": 0.4913,
+      "seconds_per_split_mean": 52.4
+    },
+    "IBM": {
+      "fingerprint": "6c82762b392d",
+      "dev_events": 561,
+      "period": {
+        "start": "2016-12-30",
+        "end": "2022-12-30",
+        "trading_days": 1511
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": 0.6042,
+          "mean": 0.6006,
+          "std": 0.2599,
+          "p05": 0.3153,
+          "p95": 0.9178,
+          "min": 0.2752,
+          "max": 0.9805
+        },
+        "information_ratio": {
+          "median": -0.1068,
+          "mean": -0.0855,
+          "std": 0.0988,
+          "p05": -0.1724,
+          "p95": 0.046,
+          "min": -0.1828,
+          "max": 0.0792
+        },
+        "max_drawdown": {
+          "median": 0.0875,
+          "mean": 0.0901,
+          "std": 0.0197,
+          "p05": 0.0688,
+          "p95": 0.1111,
+          "min": 0.0672,
+          "max": 0.1118
+        },
+        "net_pnl": {
+          "median": 20878.36,
+          "mean": 25266.986,
+          "std": 19040.5344,
+          "p05": 9254.066,
+          "p95": 50752.582,
+          "min": 7408.07,
+          "max": 57450.82
+        },
+        "total_return": {
+          "median": 0.2088,
+          "mean": 0.2527,
+          "std": 0.1904,
+          "p05": 0.0925,
+          "p95": 0.5075,
+          "min": 0.0741,
+          "max": 0.5745
+        }
+      },
+      "n_trades_median": 233.0,
+      "paths_sharpe_negative": 0,
+      "paths_beating_buy_and_hold": 5,
+      "buy_and_hold": {
+        "final_equity": 116831.88,
+        "total_return": 0.168319,
+        "cagr": 0.026284,
+        "annualized_volatility": 0.259275,
+        "annualized_sharpe": 0.230414,
+        "psr": 0.712977,
+        "max_drawdown": 0.405852
+      },
+      "primary_auc_test_mean": 0.5462,
+      "meta_auc_test_mean": 0.5698,
+      "seconds_per_split_mean": 55.4
+    },
+    "JNJ": {
+      "fingerprint": "06780df7f488",
+      "dev_events": 498,
+      "period": {
+        "start": "2017-06-27",
+        "end": "2022-12-30",
+        "trading_days": 1389
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.2774,
+          "mean": -0.2797,
+          "std": 0.2277,
+          "p05": -0.5427,
+          "p95": -0.0474,
+          "min": -0.5693,
+          "max": -0.0404
+        },
+        "information_ratio": {
+          "median": -0.5759,
+          "mean": -0.5653,
+          "std": 0.0552,
+          "p05": -0.628,
+          "p95": -0.509,
+          "min": -0.6363,
+          "max": -0.5084
+        },
+        "max_drawdown": {
+          "median": 0.1666,
+          "mean": 0.1539,
+          "std": 0.0459,
+          "p05": 0.0918,
+          "p95": 0.1916,
+          "min": 0.0767,
+          "max": 0.1946
+        },
+        "net_pnl": {
+          "median": -9298.68,
+          "mean": -8657.11,
+          "std": 5798.9956,
+          "p05": -15301.464,
+          "p95": -2759.734,
+          "min": -16095.96,
+          "max": -2677.08
+        },
+        "total_return": {
+          "median": -0.093,
+          "mean": -0.0866,
+          "std": 0.058,
+          "p05": -0.153,
+          "p95": -0.0276,
+          "min": -0.161,
+          "max": -0.0268
+        }
+      },
+      "n_trades_median": 298.0,
+      "paths_sharpe_negative": 5,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 149481.15,
+        "total_return": 0.494811,
+        "cagr": 0.075659,
+        "annualized_volatility": 0.201995,
+        "annualized_sharpe": 0.462381,
+        "psr": 0.859649,
+        "max_drawdown": 0.273663
+      },
+      "primary_auc_test_mean": 0.5064,
+      "meta_auc_test_mean": 0.5036,
+      "seconds_per_split_mean": 56.8
+    },
+    "JPM": {
+      "fingerprint": "1071cd5fa528",
+      "dev_events": 515,
+      "period": {
+        "start": "2017-06-27",
+        "end": "2022-12-30",
+        "trading_days": 1389
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.4188,
+          "mean": -0.4483,
+          "std": 0.1109,
+          "p05": -0.5995,
+          "p95": -0.3681,
+          "min": -0.6387,
+          "max": -0.3663
+        },
+        "information_ratio": {
+          "median": -0.5889,
+          "mean": -0.5919,
+          "std": 0.0248,
+          "p05": -0.6243,
+          "p95": -0.5695,
+          "min": -0.6311,
+          "max": -0.5684
+        },
+        "max_drawdown": {
+          "median": 0.2205,
+          "mean": 0.2243,
+          "std": 0.0276,
+          "p05": 0.199,
+          "p95": 0.259,
+          "min": 0.1987,
+          "max": 0.2643
+        },
+        "net_pnl": {
+          "median": -18496.96,
+          "mean": -18384.688,
+          "std": 2757.3614,
+          "p05": -21785.21,
+          "p95": -15446.916,
+          "min": -22574.01,
+          "max": -15004.04
+        },
+        "total_return": {
+          "median": -0.185,
+          "mean": -0.1838,
+          "std": 0.0276,
+          "p05": -0.2179,
+          "p95": -0.1545,
+          "min": -0.2257,
+          "max": -0.15
+        }
+      },
+      "n_trades_median": 344.0,
+      "paths_sharpe_negative": 5,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 178659.02,
+        "total_return": 0.78659,
+        "cagr": 0.111025,
+        "annualized_volatility": 0.308733,
+        "annualized_sharpe": 0.494942,
+        "psr": 0.878266,
+        "max_drawdown": 0.436265
+      },
+      "primary_auc_test_mean": 0.496,
+      "meta_auc_test_mean": 0.5207,
+      "seconds_per_split_mean": 57.5
+    },
+    "KO": {
+      "fingerprint": "67f5a4a3828b",
+      "dev_events": 525,
+      "period": {
+        "start": "2017-06-27",
+        "end": "2022-12-30",
+        "trading_days": 1389
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.4824,
+          "mean": -0.5127,
+          "std": 0.198,
+          "p05": -0.7636,
+          "p95": -0.3079,
+          "min": -0.8109,
+          "max": -0.2813
+        },
+        "information_ratio": {
+          "median": -0.6581,
+          "mean": -0.6658,
+          "std": 0.0359,
+          "p05": -0.712,
+          "p95": -0.6306,
+          "min": -0.7204,
+          "max": -0.627
+        },
+        "max_drawdown": {
+          "median": 0.1499,
+          "mean": 0.162,
+          "std": 0.041,
+          "p05": 0.1241,
+          "p95": 0.2113,
+          "min": 0.1234,
+          "max": 0.2158
+        },
+        "net_pnl": {
+          "median": -8659.66,
+          "mean": -11071.582,
+          "std": 4293.4793,
+          "p05": -16563.514,
+          "p95": -7358.632,
+          "min": -17257.51,
+          "max": -7046.65
+        },
+        "total_return": {
+          "median": -0.0866,
+          "mean": -0.1107,
+          "std": 0.0429,
+          "p05": -0.1656,
+          "p95": -0.0736,
+          "min": -0.1726,
+          "max": -0.0705
+        }
+      },
+      "n_trades_median": 226.0,
+      "paths_sharpe_negative": 5,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 167064.87,
+        "total_return": 0.670649,
+        "cagr": 0.097582,
+        "annualized_volatility": 0.207441,
+        "annualized_sharpe": 0.553309,
+        "psr": 0.899711,
+        "max_drawdown": 0.369875
+      },
+      "primary_auc_test_mean": 0.495,
+      "meta_auc_test_mean": 0.5291,
+      "seconds_per_split_mean": 60.2
+    },
+    "MCD": {
+      "fingerprint": "e1e1ddd9e292",
+      "dev_events": 514,
+      "period": {
+        "start": "2017-06-27",
+        "end": "2022-12-30",
+        "trading_days": 1389
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.1702,
+          "mean": -0.0578,
+          "std": 0.4491,
+          "p05": -0.4,
+          "p95": 0.5465,
+          "min": -0.4357,
+          "max": 0.7194
+        },
+        "information_ratio": {
+          "median": -0.7006,
+          "mean": -0.6671,
+          "std": 0.0697,
+          "p05": -0.7206,
+          "p95": -0.5723,
+          "min": -0.7231,
+          "max": -0.5533
+        },
+        "max_drawdown": {
+          "median": 0.1916,
+          "mean": 0.1537,
+          "std": 0.0694,
+          "p05": 0.06,
+          "p95": 0.208,
+          "min": 0.0426,
+          "max": 0.2117
+        },
+        "net_pnl": {
+          "median": -5309.43,
+          "mean": -3248.37,
+          "std": 9271.656,
+          "p05": -10267.358,
+          "p95": 9274.244,
+          "min": -10753.52,
+          "max": 12742.47
+        },
+        "total_return": {
+          "median": -0.0531,
+          "mean": -0.0325,
+          "std": 0.0927,
+          "p05": -0.1027,
+          "p95": 0.0927,
+          "min": -0.1075,
+          "max": 0.1274
+        }
+      },
+      "n_trades_median": 205.0,
+      "paths_sharpe_negative": 4,
+      "paths_beating_buy_and_hold": 1,
+      "buy_and_hold": {
+        "final_equity": 194811.33,
+        "total_return": 0.948113,
+        "cagr": 0.128609,
+        "annualized_volatility": 0.232776,
+        "annualized_sharpe": 0.636007,
+        "psr": 0.932717,
+        "max_drawdown": 0.368986
+      },
+      "primary_auc_test_mean": 0.5126,
+      "meta_auc_test_mean": 0.5478,
+      "seconds_per_split_mean": 55.8
+    },
+    "MMM": {
+      "fingerprint": "c4b6f40b5dde",
+      "dev_events": 514,
+      "period": {
+        "start": "2017-06-27",
+        "end": "2022-12-30",
+        "trading_days": 1389
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.5479,
+          "mean": -0.3282,
+          "std": 0.3571,
+          "p05": -0.5661,
+          "p95": 0.1605,
+          "min": -0.5694,
+          "max": 0.2579
+        },
+        "information_ratio": {
+          "median": 0.0163,
+          "mean": 0.0542,
+          "std": 0.0886,
+          "p05": -0.0112,
+          "p95": 0.1753,
+          "min": -0.0127,
+          "max": 0.2013
+        },
+        "max_drawdown": {
+          "median": 0.2557,
+          "mean": 0.2274,
+          "std": 0.0679,
+          "p05": 0.134,
+          "p95": 0.273,
+          "min": 0.109,
+          "max": 0.2758
+        },
+        "net_pnl": {
+          "median": -16864.37,
+          "mean": -11810.32,
+          "std": 12068.4297,
+          "p05": -20555.242,
+          "p95": 4750.642,
+          "min": -20777.73,
+          "max": 8499.14
+        },
+        "total_return": {
+          "median": -0.1686,
+          "mean": -0.1181,
+          "std": 0.1207,
+          "p05": -0.2056,
+          "p95": 0.0475,
+          "min": -0.2078,
+          "max": 0.085
+        }
+      },
+      "n_trades_median": 300.0,
+      "paths_sharpe_negative": 4,
+      "paths_beating_buy_and_hold": 1,
+      "buy_and_hold": {
+        "final_equity": 67648.85,
+        "total_return": -0.323511,
+        "cagr": -0.068453,
+        "annualized_volatility": 0.262531,
+        "annualized_sharpe": -0.137911,
+        "psr": 0.372832,
+        "max_drawdown": 0.513593
+      },
+      "primary_auc_test_mean": 0.5129,
+      "meta_auc_test_mean": 0.502,
+      "seconds_per_split_mean": 58.2
+    },
+    "MRK": {
+      "fingerprint": "75bd62db5d41",
+      "dev_events": 500,
+      "period": {
+        "start": "2017-05-17",
+        "end": "2022-12-30",
+        "trading_days": 1417
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.374,
+          "mean": -0.3645,
+          "std": 0.5552,
+          "p05": -0.9459,
+          "p95": 0.3243,
+          "min": -1.0012,
+          "max": 0.4481
+        },
+        "information_ratio": {
+          "median": -0.8211,
+          "mean": -0.8045,
+          "std": 0.1189,
+          "p05": -0.9232,
+          "p95": -0.6535,
+          "min": -0.9334,
+          "max": -0.6273
+        },
+        "max_drawdown": {
+          "median": 0.1831,
+          "mean": 0.1797,
+          "std": 0.0616,
+          "p05": 0.1068,
+          "p95": 0.249,
+          "min": 0.0907,
+          "max": 0.2638
+        },
+        "net_pnl": {
+          "median": -9975.91,
+          "mean": -8841.826,
+          "std": 13623.2147,
+          "p05": -22835.628,
+          "p95": 8429.044,
+          "min": -24472.35,
+          "max": 11872.45
+        },
+        "total_return": {
+          "median": -0.0998,
+          "mean": -0.0884,
+          "std": 0.1362,
+          "p05": -0.2284,
+          "p95": 0.0843,
+          "min": -0.2447,
+          "max": 0.1187
+        }
+      },
+      "n_trades_median": 223.0,
+      "paths_sharpe_negative": 4,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 217821.5,
+        "total_return": 1.178215,
+        "cagr": 0.148492,
+        "annualized_volatility": 0.225753,
+        "annualized_sharpe": 0.726456,
+        "psr": 0.956515,
+        "max_drawdown": 0.272615
+      },
+      "primary_auc_test_mean": 0.4932,
+      "meta_auc_test_mean": 0.4726,
+      "seconds_per_split_mean": 57.8
+    },
+    "MSFT": {
+      "fingerprint": "e01f25a05456",
+      "dev_events": 576,
+      "period": {
+        "start": "2017-03-01",
+        "end": "2022-12-30",
+        "trading_days": 1471
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.5872,
+          "mean": -0.6869,
+          "std": 0.328,
+          "p05": -1.1269,
+          "p95": -0.4431,
+          "min": -1.2568,
+          "max": -0.4107
+        },
+        "information_ratio": {
+          "median": -1.1347,
+          "mean": -1.1399,
+          "std": 0.0725,
+          "p05": -1.2332,
+          "p95": -1.0695,
+          "min": -1.2566,
+          "max": -1.0595
+        },
+        "max_drawdown": {
+          "median": 0.2485,
+          "mean": 0.2622,
+          "std": 0.0761,
+          "p05": 0.2048,
+          "p95": 0.3647,
+          "min": 0.2024,
+          "max": 0.3925
+        },
+        "net_pnl": {
+          "median": -18900.17,
+          "mean": -22433.408,
+          "std": 9339.3176,
+          "p05": -35161.658,
+          "p95": -15592.712,
+          "min": -38627.31,
+          "max": -14874.35
+        },
+        "total_return": {
+          "median": -0.189,
+          "mean": -0.2243,
+          "std": 0.0934,
+          "p05": -0.3516,
+          "p95": -0.1559,
+          "min": -0.3863,
+          "max": -0.1487
+        }
+      },
+      "n_trades_median": 249.0,
+      "paths_sharpe_negative": 5,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 403323.15,
+        "total_return": 3.033232,
+        "cagr": 0.269859,
+        "annualized_volatility": 0.2928,
+        "annualized_sharpe": 0.962731,
+        "psr": 0.989676,
+        "max_drawdown": 0.371485
+      },
+      "primary_auc_test_mean": 0.4753,
+      "meta_auc_test_mean": 0.5236,
+      "seconds_per_split_mean": 58.0
+    },
+    "NKE": {
+      "fingerprint": "3608e0709bfe",
+      "dev_events": 527,
+      "period": {
+        "start": "2017-06-30",
+        "end": "2022-12-30",
+        "trading_days": 1386
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": 0.1775,
+          "mean": 0.0861,
+          "std": 0.2446,
+          "p05": -0.2464,
+          "p95": 0.2603,
+          "min": -0.3406,
+          "max": 0.2793
+        },
+        "information_ratio": {
+          "median": -0.571,
+          "mean": -0.5891,
+          "std": 0.0463,
+          "p05": -0.6526,
+          "p95": -0.5617,
+          "min": -0.6707,
+          "max": -0.5617
+        },
+        "max_drawdown": {
+          "median": 0.1157,
+          "mean": 0.1351,
+          "std": 0.0331,
+          "p05": 0.1103,
+          "p95": 0.1798,
+          "min": 0.1092,
+          "max": 0.1878
+        },
+        "net_pnl": {
+          "median": 4713.62,
+          "mean": 2509.912,
+          "std": 7852.0209,
+          "p05": -8114.838,
+          "p95": 8033.586,
+          "min": -11231.51,
+          "max": 8484.11
+        },
+        "total_return": {
+          "median": 0.0471,
+          "mean": 0.0251,
+          "std": 0.0785,
+          "p05": -0.0811,
+          "p95": 0.0803,
+          "min": -0.1123,
+          "max": 0.0848
+        }
+      },
+      "n_trades_median": 219.0,
+      "paths_sharpe_negative": 1,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 218568.25,
+        "total_return": 1.185683,
+        "cagr": 0.152771,
+        "annualized_volatility": 0.323672,
+        "annualized_sharpe": 0.600332,
+        "psr": 0.921745,
+        "max_drawdown": 0.527314
+      },
+      "primary_auc_test_mean": 0.4983,
+      "meta_auc_test_mean": 0.5203,
+      "seconds_per_split_mean": 60.3
+    },
+    "NVDA": {
+      "fingerprint": "ed9eb47dd28f",
+      "dev_events": 573,
+      "period": {
+        "start": "2017-05-15",
+        "end": "2022-12-30",
+        "trading_days": 1419
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": 0.1886,
+          "mean": 0.1853,
+          "std": 0.0643,
+          "p05": 0.1142,
+          "p95": 0.2567,
+          "min": 0.1091,
+          "max": 0.2629
+        },
+        "information_ratio": {
+          "median": -0.6972,
+          "mean": -0.6946,
+          "std": 0.0426,
+          "p05": -0.7459,
+          "p95": -0.6473,
+          "min": -0.7561,
+          "max": -0.6406
+        },
+        "max_drawdown": {
+          "median": 0.3161,
+          "mean": 0.3106,
+          "std": 0.0557,
+          "p05": 0.2394,
+          "p95": 0.3663,
+          "min": 0.2258,
+          "max": 0.3715
+        },
+        "net_pnl": {
+          "median": 10510.26,
+          "mean": 10122.828,
+          "std": 6165.7985,
+          "p05": 3633.638,
+          "p95": 17305.018,
+          "min": 3323.53,
+          "max": 18206.27
+        },
+        "total_return": {
+          "median": 0.1051,
+          "mean": 0.1012,
+          "std": 0.0617,
+          "p05": 0.0363,
+          "p95": 0.1731,
+          "min": 0.0332,
+          "max": 0.1821
+        }
+      },
+      "n_trades_median": 461.0,
+      "paths_sharpe_negative": 0,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 456757.93,
+        "total_return": 3.567579,
+        "cagr": 0.309645,
+        "annualized_volatility": 0.503862,
+        "annualized_sharpe": 0.789008,
+        "psr": 0.968412,
+        "max_drawdown": 0.663351
+      },
+      "primary_auc_test_mean": 0.5173,
+      "meta_auc_test_mean": 0.4822,
+      "seconds_per_split_mean": 67.1
+    },
+    "PG": {
+      "fingerprint": "63f777cb6d60",
+      "dev_events": 522,
+      "period": {
+        "start": "2017-05-18",
+        "end": "2022-12-30",
+        "trading_days": 1416
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.1789,
+          "mean": -0.2083,
+          "std": 0.2101,
+          "p05": -0.4691,
+          "p95": 0.0176,
+          "min": -0.5215,
+          "max": 0.0565
+        },
+        "information_ratio": {
+          "median": -0.7609,
+          "mean": -0.766,
+          "std": 0.0454,
+          "p05": -0.825,
+          "p95": -0.7234,
+          "min": -0.8401,
+          "max": -0.7176
+        },
+        "max_drawdown": {
+          "median": 0.093,
+          "mean": 0.1084,
+          "std": 0.0271,
+          "p05": 0.0858,
+          "p95": 0.1438,
+          "min": 0.084,
+          "max": 0.149
+        },
+        "net_pnl": {
+          "median": -4048.72,
+          "mean": -4472.324,
+          "std": 4624.1829,
+          "p05": -10379.01,
+          "p95": 3.18,
+          "min": -11939.21,
+          "max": 750.46
+        },
+        "total_return": {
+          "median": -0.0405,
+          "mean": -0.0447,
+          "std": 0.0462,
+          "p05": -0.1038,
+          "p95": 0.0,
+          "min": -0.1194,
+          "max": 0.0075
+        }
+      },
+      "n_trades_median": 160.0,
+      "paths_sharpe_negative": 4,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 204512.49,
+        "total_return": 1.045125,
+        "cagr": 0.135789,
+        "annualized_volatility": 0.208894,
+        "annualized_sharpe": 0.713879,
+        "psr": 0.955037,
+        "max_drawdown": 0.237725
+      },
+      "primary_auc_test_mean": 0.4745,
+      "meta_auc_test_mean": 0.5191,
+      "seconds_per_split_mean": 60.0
+    },
+    "SHW": {
+      "fingerprint": "cc8a927b1b89",
+      "dev_events": 545,
+      "period": {
+        "start": "2017-05-17",
+        "end": "2022-12-30",
+        "trading_days": 1417
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.5879,
+          "mean": -0.5642,
+          "std": 0.0884,
+          "p05": -0.6569,
+          "p95": -0.4612,
+          "min": -0.6663,
+          "max": -0.4527
+        },
+        "information_ratio": {
+          "median": -0.8205,
+          "mean": -0.8162,
+          "std": 0.0295,
+          "p05": -0.8517,
+          "p95": -0.784,
+          "min": -0.8593,
+          "max": -0.7801
+        },
+        "max_drawdown": {
+          "median": 0.2886,
+          "mean": 0.3105,
+          "std": 0.0404,
+          "p05": 0.2808,
+          "p95": 0.3653,
+          "min": 0.2799,
+          "max": 0.3756
+        },
+        "net_pnl": {
+          "median": -24723.41,
+          "mean": -24938.056,
+          "std": 4614.7688,
+          "p05": -30281.844,
+          "p95": -19672.698,
+          "min": -30944.62,
+          "max": -18990.66
+        },
+        "total_return": {
+          "median": -0.2472,
+          "mean": -0.2494,
+          "std": 0.0461,
+          "p05": -0.3028,
+          "p95": -0.1967,
+          "min": -0.3094,
+          "max": -0.1899
+        }
+      },
+      "n_trades_median": 317.0,
+      "paths_sharpe_negative": 5,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 222352.47,
+        "total_return": 1.223525,
+        "cagr": 0.152705,
+        "annualized_volatility": 0.28567,
+        "annualized_sharpe": 0.641072,
+        "psr": 0.934107,
+        "max_drawdown": 0.424586
+      },
+      "primary_auc_test_mean": 0.4785,
+      "meta_auc_test_mean": 0.4952,
+      "seconds_per_split_mean": 61.7
+    },
+    "TRV": {
+      "fingerprint": "1d5ca5ca7dd0",
+      "dev_events": 538,
+      "period": {
+        "start": "2017-06-29",
+        "end": "2022-12-30",
+        "trading_days": 1387
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.3598,
+          "mean": -0.4791,
+          "std": 0.3564,
+          "p05": -0.9538,
+          "p95": -0.1579,
+          "min": -1.0577,
+          "max": -0.1166
+        },
+        "information_ratio": {
+          "median": -0.5662,
+          "mean": -0.589,
+          "std": 0.1015,
+          "p05": -0.7263,
+          "p95": -0.5092,
+          "min": -0.7609,
+          "max": -0.5053
+        },
+        "max_drawdown": {
+          "median": 0.2251,
+          "mean": 0.2329,
+          "std": 0.0657,
+          "p05": 0.183,
+          "p95": 0.3208,
+          "min": 0.1829,
+          "max": 0.3437
+        },
+        "net_pnl": {
+          "median": -12636.58,
+          "mean": -15746.632,
+          "std": 10150.0491,
+          "p05": -29475.116,
+          "p95": -7494.594,
+          "min": -32966.4,
+          "max": -6617.59
+        },
+        "total_return": {
+          "median": -0.1264,
+          "mean": -0.1575,
+          "std": 0.1015,
+          "p05": -0.2948,
+          "p95": -0.0749,
+          "min": -0.3297,
+          "max": -0.0662
+        }
+      },
+      "n_trades_median": 347.0,
+      "paths_sharpe_negative": 5,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 166132.76,
+        "total_return": 0.661328,
+        "cagr": 0.096614,
+        "annualized_volatility": 0.27398,
+        "annualized_sharpe": 0.476625,
+        "psr": 0.861888,
+        "max_drawdown": 0.46279
+      },
+      "primary_auc_test_mean": 0.472,
+      "meta_auc_test_mean": 0.5174,
+      "seconds_per_split_mean": 62.3
+    },
+    "UNH": {
+      "fingerprint": "80c27b1e08d6",
+      "dev_events": 520,
+      "period": {
+        "start": "2017-05-16",
+        "end": "2022-12-30",
+        "trading_days": 1418
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.0817,
+          "mean": -0.0109,
+          "std": 0.1812,
+          "p05": -0.1814,
+          "p95": 0.1873,
+          "min": -0.1894,
+          "max": 0.1902
+        },
+        "information_ratio": {
+          "median": -0.9363,
+          "mean": -0.9294,
+          "std": 0.0282,
+          "p05": -0.9588,
+          "p95": -0.8939,
+          "min": -0.9634,
+          "max": -0.8876
+        },
+        "max_drawdown": {
+          "median": 0.1298,
+          "mean": 0.1232,
+          "std": 0.0391,
+          "p05": 0.0769,
+          "p95": 0.1676,
+          "min": 0.0688,
+          "max": 0.1767
+        },
+        "net_pnl": {
+          "median": -4649.33,
+          "mean": -1546.498,
+          "std": 5792.5587,
+          "p05": -6702.098,
+          "p95": 5139.122,
+          "min": -7004.92,
+          "max": 5427.68
+        },
+        "total_return": {
+          "median": -0.0465,
+          "mean": -0.0155,
+          "std": 0.0579,
+          "p05": -0.067,
+          "p95": 0.0514,
+          "min": -0.07,
+          "max": 0.0543
+        }
+      },
+      "n_trades_median": 199.0,
+      "paths_sharpe_negative": 3,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 337853.18,
+        "total_return": 2.378532,
+        "cagr": 0.241546,
+        "annualized_volatility": 0.285192,
+        "annualized_sharpe": 0.901808,
+        "psr": 0.983053,
+        "max_drawdown": 0.358999
+      },
+      "primary_auc_test_mean": 0.5194,
+      "meta_auc_test_mean": 0.5237,
+      "seconds_per_split_mean": 53.9
+    },
+    "V": {
+      "fingerprint": "9bf8496ba62d",
+      "dev_events": 543,
+      "period": {
+        "start": "2017-06-28",
+        "end": "2022-12-30",
+        "trading_days": 1388
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.1432,
+          "mean": -0.0974,
+          "std": 0.2915,
+          "p05": -0.37,
+          "p95": 0.2648,
+          "min": -0.3748,
+          "max": 0.3141
+        },
+        "information_ratio": {
+          "median": -0.6873,
+          "mean": -0.7038,
+          "std": 0.0526,
+          "p05": -0.7672,
+          "p95": -0.6489,
+          "min": -0.774,
+          "max": -0.6421
+        },
+        "max_drawdown": {
+          "median": 0.1055,
+          "mean": 0.1504,
+          "std": 0.0963,
+          "p05": 0.0745,
+          "p95": 0.2797,
+          "min": 0.072,
+          "max": 0.303
+        },
+        "net_pnl": {
+          "median": -2669.48,
+          "mean": -4072.182,
+          "std": 9958.4101,
+          "p05": -15116.796,
+          "p95": 7282.552,
+          "min": -15943.31,
+          "max": 8783.38
+        },
+        "total_return": {
+          "median": -0.0267,
+          "mean": -0.0407,
+          "std": 0.0996,
+          "p05": -0.1512,
+          "p95": 0.0728,
+          "min": -0.1594,
+          "max": 0.0878
+        }
+      },
+      "n_trades_median": 126.0,
+      "paths_sharpe_negative": 3,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 226288.79,
+        "total_return": 1.262888,
+        "cagr": 0.159822,
+        "annualized_volatility": 0.283154,
+        "annualized_sharpe": 0.665048,
+        "psr": 0.941021,
+        "max_drawdown": 0.363649
+      },
+      "primary_auc_test_mean": 0.4429,
+      "meta_auc_test_mean": 0.5059,
+      "seconds_per_split_mean": 58.5
+    },
+    "WMT": {
+      "fingerprint": "0cbc7c2e0d72",
+      "dev_events": 485,
+      "period": {
+        "start": "2017-06-28",
+        "end": "2022-12-30",
+        "trading_days": 1388
+      },
+      "n_paths": 5,
+      "overlap_violations": 0,
+      "summary": {
+        "sharpe": {
+          "median": -0.2558,
+          "mean": -0.2841,
+          "std": 0.2922,
+          "p05": -0.6138,
+          "p95": 0.0629,
+          "min": -0.6687,
+          "max": 0.1389
+        },
+        "information_ratio": {
+          "median": -0.7563,
+          "mean": -0.7666,
+          "std": 0.0778,
+          "p05": -0.8633,
+          "p95": -0.6834,
+          "min": -0.8835,
+          "max": -0.6686
+        },
+        "max_drawdown": {
+          "median": 0.177,
+          "mean": 0.1641,
+          "std": 0.0658,
+          "p05": 0.083,
+          "p95": 0.2353,
+          "min": 0.0695,
+          "max": 0.2465
+        },
+        "net_pnl": {
+          "median": -9478.58,
+          "mean": -10518.772,
+          "std": 8747.3658,
+          "p05": -20407.298,
+          "p95": -177.112,
+          "min": -22052.24,
+          "max": 2116.65
+        },
+        "total_return": {
+          "median": -0.0948,
+          "mean": -0.1052,
+          "std": 0.0875,
+          "p05": -0.2041,
+          "p95": -0.0018,
+          "min": -0.2205,
+          "max": 0.0212
+        }
+      },
+      "n_trades_median": 292.0,
+      "paths_sharpe_negative": 4,
+      "paths_beating_buy_and_hold": 0,
+      "buy_and_hold": {
+        "final_equity": 206018.22,
+        "total_return": 1.060182,
+        "cagr": 0.140228,
+        "annualized_volatility": 0.232607,
+        "annualized_sharpe": 0.680311,
+        "psr": 0.945276,
+        "max_drawdown": 0.257397
+      },
+      "primary_auc_test_mean": 0.4792,
+      "meta_auc_test_mean": 0.5038,
+      "seconds_per_split_mean": 59.9
+    }
+  },
+  "notes": [
+    "Backtest bắt đầu từ sự kiện dev đầu tiên của từng mã; Bước 16 của AAPL tính cả đoạn khởi động chưa có lệnh.",
+    "Siêu tham số lấy từ AAPL (tune trên toàn bộ dev 2014-2022), không tune lại cho mã nào.",
+    "5 path của một mã dùng chung dữ liệu nên không phải quan sát độc lập.",
+    "Rổ 30 mã là thành phần hiện tại nên có survivorship bias."
+  ]
+}

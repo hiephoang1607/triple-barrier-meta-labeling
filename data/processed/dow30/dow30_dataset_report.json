@@ -1,0 +1,35 @@
+{
+  "n_tickers": 30,
+  "oos_start_date": "2023-01-01",
+  "aapl_vs_project3": {
+    "events": 1119,
+    "columns": 573,
+    "same_events_and_columns": true,
+    "same_labels": true,
+    "min_column_corr": 1.0,
+    "exact_numeric_columns": 570,
+    "match": true
+  },
+  "dev_events": {
+    "min": 480,
+    "median": 530,
+    "max": 580,
+    "sum": 15965
+  },
+  "oos_events": {
+    "min": 232,
+    "median": 268,
+    "max": 298,
+    "sum": 8048
+  },
+  "first_dev_event": {
+    "min": "2016-12-30",
+    "max": "2017-06-30"
+  },
+  "tickers_with_small_groups": [],
+  "notes": [
+    "Chọn đặc trưng (Bước 7) được làm lại trong train của từng lần chia CPCV, không chọn trước trên cả dev.",
+    "Đặc trưng fracdiff cần 362-527 phiên khởi động, nên sự kiện đầu tiên muộn hơn đầu dữ liệu (01/2015) hơn hai năm.",
+    "Với OOS chỉ đếm số sự kiện, không xem nhãn hay kết quả."
+  ]
+}

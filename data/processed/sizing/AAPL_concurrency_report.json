@@ -1,0 +1,152 @@
+{
+  "methods": {
+    "budget": "Budgeting",
+    "ef3m": "EF3M"
+  },
+  "full_size_fraction": 0.083333,
+  "max_concurrent_positions": 12,
+  "step_size": 0.01,
+  "ef3m": {
+    "min_events": 100,
+    "refit_every": 20
+  },
+  "one_way_cost_bps": 5.0,
+  "period": {
+    "start": "2012-01-03",
+    "end": "2022-12-30",
+    "trading_days": 2768
+  },
+  "n_paths": 36,
+  "max_open_long": 4,
+  "max_open_short": 3,
+  "size_statistics": {
+    "budget": {
+      "share_of_meta_trades_taken": 0.9548,
+      "median_size": 0.5,
+      "max_size": 1.0
+    },
+    "ef3m": {
+      "share_of_meta_trades_taken": 0.9256,
+      "median_size": 0.43,
+      "max_size": 1.0
+    }
+  },
+  "summary": {
+    "fixed": {
+      "net_pnl": {
+        "median": 982.27,
+        "p05": 237.225,
+        "p95": 1617.3475
+      },
+      "sharpe": {
+        "median": 0.48065,
+        "p05": 0.116142,
+        "p95": 0.718167
+      },
+      "max_drawdown": {
+        "median": 0.005843,
+        "p05": 0.003615,
+        "p95": 0.008725
+      },
+      "annual_turnover": {
+        "median": 0.865679,
+        "p05": 0.610701,
+        "p95": 1.092694
+      },
+      "avg_gross_exposure": {
+        "median": 0.004549,
+        "p05": 0.003157,
+        "p95": 0.005596
+      },
+      "avg_active_bets": {
+        "median": 0.452673,
+        "p05": 0.314216,
+        "p95": 0.55681
+      }
+    },
+    "budget": {
+      "net_pnl": {
+        "median": 4624.51,
+        "p05": 1086.605,
+        "p95": 7456.5825
+      },
+      "sharpe": {
+        "median": 0.410685,
+        "p05": 0.097359,
+        "p95": 0.739638
+      },
+      "max_drawdown": {
+        "median": 0.02659,
+        "p05": 0.015294,
+        "p95": 0.042211
+      },
+      "annual_turnover": {
+        "median": 3.248788,
+        "p05": 2.440759,
+        "p95": 4.162348
+      },
+      "avg_gross_exposure": {
+        "median": 0.017596,
+        "p05": 0.011782,
+        "p95": 0.021565
+      },
+      "avg_active_bets": {
+        "median": 0.431539,
+        "p05": 0.297417,
+        "p95": 0.532605
+      }
+    },
+    "ef3m": {
+      "net_pnl": {
+        "median": 5473.78,
+        "p05": 1415.865,
+        "p95": 9379.765
+      },
+      "sharpe": {
+        "median": 0.493024,
+        "p05": 0.153028,
+        "p95": 0.738447
+      },
+      "max_drawdown": {
+        "median": 0.026123,
+        "p05": 0.018837,
+        "p95": 0.040327
+      },
+      "annual_turnover": {
+        "median": 3.522788,
+        "p05": 2.580612,
+        "p95": 4.614176
+      },
+      "avg_gross_exposure": {
+        "median": 0.019634,
+        "p05": 0.012991,
+        "p95": 0.025278
+      },
+      "avg_active_bets": {
+        "median": 0.422868,
+        "p05": 0.293895,
+        "p95": 0.516167
+      }
+    }
+  },
+  "versus_baseline": {
+    "budget": {
+      "paths_sharpe_above_baseline": 15,
+      "paths_pnl_above_baseline": 35,
+      "paths_with_loss": 1,
+      "median_sharpe_change": -0.0151
+    },
+    "ef3m": {
+      "paths_sharpe_above_baseline": 20,
+      "paths_pnl_above_baseline": 35,
+      "paths_with_loss": 1,
+      "median_sharpe_change": 0.019
+    }
+  },
+  "notes": [
+    "PnL thô phụ thuộc vào lượng vốn dùng, nên chưa kết luận được cách nào tốt hơn từ PnL thô.",
+    "Các path dùng chung dữ liệu nên không phải quan sát độc lập.",
+    "Size chốt lúc vào lệnh và không đổi khi số lệnh đang mở thay đổi sau đó.",
+    "EF3M dùng size của budgeting cho tới khi path có đủ số sự kiện tối thiểu."
+  ]
+}

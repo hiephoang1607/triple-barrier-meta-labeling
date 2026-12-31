@@ -1,0 +1,66 @@
+{
+  "n_tickers": 30,
+  "tickers": [
+    "AAPL",
+    "AMGN",
+    "AMZN",
+    "AXP",
+    "BA",
+    "CAT",
+    "CRM",
+    "CSCO",
+    "CVX",
+    "DIS",
+    "GOOGL",
+    "GS",
+    "HD",
+    "HON",
+    "IBM",
+    "JNJ",
+    "JPM",
+    "KO",
+    "MCD",
+    "MMM",
+    "MRK",
+    "MSFT",
+    "NKE",
+    "NVDA",
+    "PG",
+    "SHW",
+    "TRV",
+    "UNH",
+    "V",
+    "WMT"
+  ],
+  "first_session": "2015-01-02",
+  "last_session": "2025-12-30",
+  "oos_start_date": "2023-01-01",
+  "tickers_with_calendar_gaps": [],
+  "high_low_fixed": 0,
+  "extreme_moves": {
+    "CRM": "2020-08-26 +26.0%",
+    "NVDA": "2016-11-11 +29.8%"
+  },
+  "aapl_check": {
+    "common_sessions": 2765,
+    "first_session": "2015-01-02",
+    "last_session": "2025-12-30",
+    "sessions_only_in_eda": 0,
+    "sessions_only_in_tbl": 0,
+    "price_scale": 1.0,
+    "max_relative_price_diff": {
+      "Open": 8.017565682472139e-07,
+      "High": 8.017565684692585e-07,
+      "Low": 8.017565684692585e-07,
+      "Close": 8.017565684692585e-07
+    },
+    "volume_mismatches": 0,
+    "tolerance": 1e-05,
+    "match": true
+  },
+  "notes": [
+    "Rổ 30 mã là thành phần hiện tại, không phải rổ theo từng thời điểm: có survivorship bias.",
+    "Giá từ EDA bắt đầu năm 2015, còn AAPL của TBL bắt đầu năm 2012.",
+    "Các phiên từ 2023-01-01 là OOS đã khóa; bước này chỉ kiểm tra chất lượng dữ liệu."
+  ]
+}

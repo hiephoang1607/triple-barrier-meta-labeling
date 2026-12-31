@@ -1,0 +1,7 @@
+{
+  "step": 36,
+  "configs": [
+    "pooled_base",
+    "pooled_cross"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "num_samples": 1324,
+  "avg_uniqueness_rf_max_samples": 0.567293,
+  "min_uniqueness": 0.188889,
+  "max_uniqueness": 1.0,
+  "mean_concurrency_active_bars": 1.8,
+  "max_concurrency": 6,
+  "zero_weight_samples": 0,
+  "min_sample_weight": 0.0,
+  "max_sample_weight": 10.859697,
+  "effective_sample_size_ess": 698.01,
+  "ess_ratio_pct": 52.72
+}

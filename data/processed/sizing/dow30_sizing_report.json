@@ -1,0 +1,123 @@
+{
+  "n_tickers": 30,
+  "n_paths": 150,
+  "period": {
+    "start": "2016-12-30",
+    "end": "2022-12-30"
+  },
+  "baseline_tickers_sharpe_positive": 9,
+  "reference_ticker": "AAPL",
+  "bootstrap": {
+    "n_bootstrap": 2000,
+    "bootstrap_block": 20,
+    "random_state": 42
+  },
+  "methods": {
+    "fixed": {
+      "median_sharpe": -0.1993,
+      "median_net_pnl": -182.12,
+      "tickers_sharpe_positive": 9,
+      "worst_max_drawdown": 0.019183,
+      "max_active_bets": 5,
+      "paths_without_trades": 0
+    },
+    "prob_half": {
+      "median_sharpe": -0.0868,
+      "median_net_pnl": -18.34,
+      "tickers_sharpe_positive": 12,
+      "worst_max_drawdown": 0.004324,
+      "max_active_bets": 4,
+      "paths_without_trades": 0,
+      "median_sharpe_change": 0.1188,
+      "sharpe_change_ci": [
+        -0.0223,
+        0.2152
+      ],
+      "tickers_above_baseline": 20,
+      "reference_sharpe_change": 0.1093
+    },
+    "prob_breakeven": {
+      "median_sharpe": -0.0978,
+      "median_net_pnl": -26.2,
+      "tickers_sharpe_positive": 7,
+      "worst_max_drawdown": 0.008543,
+      "max_active_bets": 5,
+      "paths_without_trades": 5,
+      "median_sharpe_change": -0.0339,
+      "sharpe_change_ci": [
+        -0.1039,
+        0.0651
+      ],
+      "tickers_above_baseline": 13,
+      "reference_sharpe_change": 0.0834
+    },
+    "budget": {
+      "median_sharpe": -0.2651,
+      "median_net_pnl": -1281.95,
+      "tickers_sharpe_positive": 9,
+      "worst_max_drawdown": 0.086693,
+      "max_active_bets": 4,
+      "paths_without_trades": 0,
+      "median_sharpe_change": 0.0042,
+      "sharpe_change_ci": [
+        -0.072,
+        0.0813
+      ],
+      "tickers_above_baseline": 16,
+      "reference_sharpe_change": -0.1718
+    },
+    "ef3m": {
+      "median_sharpe": -0.2618,
+      "median_net_pnl": -1338.08,
+      "tickers_sharpe_positive": 10,
+      "worst_max_drawdown": 0.084903,
+      "max_active_bets": 4,
+      "paths_without_trades": 0,
+      "median_sharpe_change": 0.0274,
+      "sharpe_change_ci": [
+        -0.0495,
+        0.1058
+      ],
+      "tickers_above_baseline": 16,
+      "reference_sharpe_change": -0.0792
+    },
+    "dynamic_fixed": {
+      "median_sharpe": -0.0974,
+      "median_net_pnl": -77.02,
+      "tickers_sharpe_positive": 11,
+      "worst_max_drawdown": 0.027671,
+      "max_active_bets": 5,
+      "paths_without_trades": 4,
+      "median_sharpe_change": 0.0189,
+      "sharpe_change_ci": [
+        -0.2155,
+        0.2359
+      ],
+      "tickers_above_baseline": 16,
+      "reference_sharpe_change": 0.4155
+    },
+    "dynamic_update": {
+      "median_sharpe": -0.1212,
+      "median_net_pnl": -118.1,
+      "tickers_sharpe_positive": 7,
+      "worst_max_drawdown": 0.024742,
+      "max_active_bets": 5,
+      "paths_without_trades": 4,
+      "median_sharpe_change": -0.058,
+      "sharpe_change_ci": [
+        -0.1227,
+        0.0484
+      ],
+      "tickers_above_baseline": 13,
+      "reference_sharpe_change": -0.0652
+    }
+  },
+  "notes": [
+    "Mọi tham số lấy từ AAPL và chốt trước, không tune cho mã nào.",
+    "Không tính mức tăng PnL theo % vì baseline lỗ ở nhiều mã.",
+    "Giao dịch ít hơn cũng làm lỗ ít hơn, nên PnL thô cao hơn baseline chưa chắc là đặt size tốt hơn.",
+    "Khoảng tin cậy chưa hiệu chỉnh cho việc so 6 cách cùng lúc.",
+    "Rổ 30 mã là thành phần hiện tại nên có survivorship bias.",
+    "Chỉ dùng giai đoạn trước 2023, dữ liệu 2023-2025 vẫn khóa."
+  ]
+}

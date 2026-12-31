@@ -1,0 +1,239 @@
+{
+  "backtest_config": {
+    "initial_capital": 100000.0,
+    "commission_bps": 2.0,
+    "slippage_bps": 3.0,
+    "max_concurrent_positions": 3,
+    "max_leverage": 1.0,
+    "pt_mult": 2.0,
+    "sl_mult": 1.0,
+    "vertical_days": 20,
+    "n_trials_counted": 146
+  },
+  "locked_oos_meta_strategy": {
+    "period": {
+      "start": "2023-01-02 19:00:00-05:00",
+      "end": "2025-12-29 19:00:00-05:00",
+      "trading_days": 751,
+      "years": 2.98
+    },
+    "strategy_performance": {
+      "initial_capital": 100000.0,
+      "final_equity": 105669.73,
+      "net_dollar_pnl": 5669.73,
+      "total_return": 0.056697,
+      "cagr": 0.018677,
+      "annualized_volatility": 0.07304,
+      "daily_sharpe": 0.018262,
+      "annualized_sharpe": 0.289906,
+      "psr": 0.690451,
+      "dsr": 0.015237,
+      "dsr_n_trials_counted": 146,
+      "dsr_sr_star_annualized": 1.551792,
+      "max_drawdown": 0.143921,
+      "dd_95_percentile": 0.047434,
+      "tuw_95_percentile_years": 0.412594,
+      "calmar_ratio": 0.129775,
+      "avg_gross_exposure": 0.224915,
+      "max_gross_exposure": 0.678791,
+      "avg_concurrent_positions": 0.673768
+    },
+    "turnover_and_costs": {
+      "one_way_cost_bps": 5.0,
+      "total_transaction_costs": 7660.12,
+      "avg_daily_turnover": 0.190326,
+      "annualized_turnover": 47.962094,
+      "total_turnover": 142.934652,
+      "return_on_execution_costs": 0.740162
+    },
+    "trade_and_hhi_statistics": {
+      "n_trades": 214,
+      "hit_rate": 0.397196,
+      "avg_win_ret": 0.029182,
+      "avg_loss_ret": -0.017771,
+      "payoff_ratio": 1.642101,
+      "profit_factor": 1.068859,
+      "avg_holding_bars": 3.364486,
+      "hhi_positive_trade_returns": 0.001088,
+      "hhi_negative_trade_returns": 0.001703,
+      "hhi_monthly_bet_timing": 0.003995,
+      "hhi_positive_daily_returns": 0.002409,
+      "hhi_negative_daily_returns": 0.003809,
+      "exit_reason_breakdown": {
+        "sl": 0.5234,
+        "pt": 0.3178,
+        "pt_gap": 0.0794,
+        "sl_gap": 0.0794
+      }
+    },
+    "buy_and_hold_benchmark": {
+      "final_equity": 212665.99,
+      "total_return": 1.12666,
+      "cagr": 0.288131,
+      "annualized_volatility": 0.257126,
+      "annualized_sharpe": 1.112572,
+      "psr": 0.974818,
+      "max_drawdown": 0.333605
+    },
+    "relative_vs_buy_and_hold": {
+      "excess_total_return": -1.069963,
+      "excess_cagr": -0.269453,
+      "sharpe_diff": -0.822666,
+      "max_dd_reduction": 0.189684,
+      "beta_to_aapl": 0.072626,
+      "annualized_alpha": 0.000399,
+      "information_ratio": -1.065177
+    }
+  },
+  "locked_oos_primary_only": {
+    "period": {
+      "start": "2023-01-02 19:00:00-05:00",
+      "end": "2025-12-29 19:00:00-05:00",
+      "trading_days": 751,
+      "years": 2.98
+    },
+    "strategy_performance": {
+      "initial_capital": 100000.0,
+      "final_equity": 94775.86,
+      "net_dollar_pnl": -5224.14,
+      "total_return": -0.052241,
+      "cagr": -0.017843,
+      "annualized_volatility": 0.080888,
+      "daily_sharpe": -0.01147,
+      "annualized_sharpe": -0.182082,
+      "psr": 0.37624,
+      "dsr": 0.001458,
+      "dsr_n_trials_counted": 146,
+      "dsr_sr_star_annualized": 1.536348,
+      "max_drawdown": 0.173998,
+      "dd_95_percentile": 0.132063,
+      "tuw_95_percentile_years": 1.068172,
+      "calmar_ratio": -0.102548,
+      "avg_gross_exposure": 0.263385,
+      "max_gross_exposure": 0.679694,
+      "avg_concurrent_positions": 0.789614
+    },
+    "turnover_and_costs": {
+      "one_way_cost_bps": 5.0,
+      "total_transaction_costs": 8790.12,
+      "avg_daily_turnover": 0.232087,
+      "annualized_turnover": 58.486046,
+      "total_turnover": 174.297701,
+      "return_on_execution_costs": -0.59432
+    },
+    "trade_and_hhi_statistics": {
+      "n_trades": 261,
+      "hit_rate": 0.371648,
+      "avg_win_ret": 0.029016,
+      "avg_loss_ret": -0.017977,
+      "payoff_ratio": 1.614068,
+      "profit_factor": 0.947332,
+      "avg_holding_bars": 3.272031,
+      "hhi_positive_trade_returns": 0.000886,
+      "hhi_negative_trade_returns": 0.001446,
+      "hhi_monthly_bet_timing": 0.002608,
+      "hhi_positive_daily_returns": 0.002193,
+      "hhi_negative_daily_returns": 0.003417,
+      "exit_reason_breakdown": {
+        "sl": 0.5402,
+        "pt": 0.295,
+        "sl_gap": 0.0881,
+        "pt_gap": 0.0766
+      }
+    },
+    "buy_and_hold_benchmark": {
+      "final_equity": 212665.99,
+      "total_return": 1.12666,
+      "cagr": 0.288131,
+      "annualized_volatility": 0.257126,
+      "annualized_sharpe": 1.112572,
+      "psr": 0.974818,
+      "max_drawdown": 0.333605
+    },
+    "relative_vs_buy_and_hold": {
+      "excess_total_return": -1.178901,
+      "excess_cagr": -0.305974,
+      "sharpe_diff": -1.294654,
+      "max_dd_reduction": 0.159607,
+      "beta_to_aapl": 0.048937,
+      "annualized_alpha": -0.028728,
+      "information_ratio": -1.169216
+    }
+  },
+  "development_oof_meta_strategy": {
+    "period": {
+      "start": "2012-01-02 19:00:00-05:00",
+      "end": "2022-12-29 19:00:00-05:00",
+      "trading_days": 2768,
+      "years": 10.984
+    },
+    "strategy_performance": {
+      "initial_capital": 100000.0,
+      "final_equity": 165692.94,
+      "net_dollar_pnl": 65692.94,
+      "total_return": 0.656929,
+      "cagr": 0.047045,
+      "annualized_volatility": 0.077291,
+      "daily_sharpe": 0.039894,
+      "annualized_sharpe": 0.633297,
+      "psr": 0.984332,
+      "dsr": 0.305647,
+      "dsr_n_trials_counted": 146,
+      "dsr_sr_star_annualized": 0.782806,
+      "max_drawdown": 0.175526,
+      "dd_95_percentile": 0.082031,
+      "tuw_95_percentile_years": 0.632854,
+      "calmar_ratio": 0.268025,
+      "avg_gross_exposure": 0.206121,
+      "max_gross_exposure": 1.010687,
+      "avg_concurrent_positions": 0.617052
+    },
+    "turnover_and_costs": {
+      "one_way_cost_bps": 5.0,
+      "total_transaction_costs": 27621.87,
+      "avg_daily_turnover": 0.152567,
+      "annualized_turnover": 38.446951,
+      "total_turnover": 422.306188,
+      "return_on_execution_costs": 2.378294
+    },
+    "trade_and_hhi_statistics": {
+      "n_trades": 633,
+      "hit_rate": 0.406003,
+      "avg_win_ret": 0.032721,
+      "avg_loss_ret": -0.018042,
+      "payoff_ratio": 1.813573,
+      "profit_factor": 1.215983,
+      "avg_holding_bars": 3.698262,
+      "hhi_positive_trade_returns": 0.000972,
+      "hhi_negative_trade_returns": 0.0006,
+      "hhi_monthly_bet_timing": 0.001151,
+      "hhi_positive_daily_returns": 0.00153,
+      "hhi_negative_daily_returns": 0.001223,
+      "exit_reason_breakdown": {
+        "sl": 0.5039,
+        "pt": 0.3333,
+        "sl_gap": 0.0885,
+        "pt_gap": 0.0711,
+        "vertical": 0.0032
+      }
+    },
+    "buy_and_hold_benchmark": {
+      "final_equity": 1041957.32,
+      "total_return": 9.419573,
+      "cagr": 0.237843,
+      "annualized_volatility": 0.291013,
+      "annualized_sharpe": 0.879142,
+      "psr": 0.998128,
+      "max_drawdown": 0.437972
+    },
+    "relative_vs_buy_and_hold": {
+      "excess_total_return": -8.762644,
+      "excess_cagr": -0.190797,
+      "sharpe_diff": -0.245845,
+      "max_dd_reduction": 0.262446,
+      "beta_to_aapl": 0.07384,
+      "annualized_alpha": 0.030057,
+      "information_ratio": -0.740058
+    }
+  }
+}

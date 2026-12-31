@@ -1,0 +1,79 @@
+{
+  "mode": "pilot",
+  "embargo_days": [
+    1,
+    20
+  ],
+  "purge_days": 5,
+  "n_placebo": 20,
+  "train_dropped_per_split": [
+    7,
+    15,
+    11,
+    13,
+    6,
+    9,
+    12,
+    14,
+    7,
+    5,
+    16,
+    9,
+    7,
+    5,
+    0
+  ],
+  "comparison": {
+    "primary_auc_test": {
+      "base": 0.5398,
+      "longer_embargo": 0.5392,
+      "change": -0.0006,
+      "placebo_change_p05": -0.0019,
+      "placebo_change_p95": 0.0014,
+      "outside_placebo_range": false,
+      "longer_embargo_full_retrain": 0.5402,
+      "change_full_retrain": 0.0005
+    },
+    "meta_auc_test": {
+      "base": 0.5377,
+      "longer_embargo": 0.541,
+      "change": 0.0033,
+      "placebo_change_p05": -0.0071,
+      "placebo_change_p95": 0.0105,
+      "outside_placebo_range": false,
+      "longer_embargo_full_retrain": 0.534,
+      "change_full_retrain": -0.0037
+    },
+    "sharpe": {
+      "base": 0.448,
+      "longer_embargo": 0.3601,
+      "change": -0.0879,
+      "placebo_change_p05": -0.1597,
+      "placebo_change_p95": 0.0449,
+      "outside_placebo_range": false,
+      "longer_embargo_full_retrain": 0.4309,
+      "change_full_retrain": -0.0171
+    }
+  },
+  "path_sharpe": {
+    "1": [
+      0.448,
+      0.2117,
+      0.2458,
+      0.4903,
+      0.6469
+    ],
+    "20": [
+      0.6828,
+      0.0467,
+      0.4095,
+      0.4309,
+      0.4735
+    ]
+  },
+  "notes": [
+    "embargo cộng dồn với purge: train sau test cách purge_days + embargo_days phiên.",
+    "Đối chứng giữ nguyên feature của bản embargo gốc và bỏ ngẫu nhiên cùng số mẫu train.",
+    "Các lần chia và các path dùng chung dữ liệu nên không độc lập."
+  ]
+}

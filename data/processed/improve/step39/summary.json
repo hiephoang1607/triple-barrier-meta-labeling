@@ -1,0 +1,128 @@
+{
+  "final": "38:risk_brake",
+  "stages": [
+    {
+      "label": "TBL cũ",
+      "sharpe": -0.5797393252850194,
+      "ci_low": -1.1406,
+      "ci_high": -0.0231,
+      "appraisal_ratio": -0.7826592728412398
+    },
+    {
+      "label": "Bước 2: nhãn riêng từng chiều",
+      "sharpe": 0.13027198704311774,
+      "ci_low": -0.5071,
+      "ci_high": 0.7476,
+      "appraisal_ratio": -0.25388557687479935
+    },
+    {
+      "label": "Bước 3: học chung 30 mã",
+      "sharpe": 0.34950597188544014,
+      "ci_low": -0.4061,
+      "ci_high": 1.015,
+      "appraisal_ratio": -0.20573479617795026
+    },
+    {
+      "label": "Bước 4: ngưỡng và hiệu chỉnh",
+      "sharpe": 0.34950597188544014,
+      "ci_low": -0.4061,
+      "ci_high": 1.015,
+      "appraisal_ratio": -0.20573479617795026
+    },
+    {
+      "label": "Bước 5: size cấp danh mục",
+      "sharpe": 0.13178542282851846,
+      "ci_low": -0.578,
+      "ci_high": 0.8313,
+      "appraisal_ratio": -0.22602826798883688
+    }
+  ],
+  "comparison": {
+    "final_minus_old_tbl": {
+      "sharpe": 0.7115247481135378,
+      "ci95": [
+        0.0044,
+        1.4527
+      ]
+    },
+    "final_minus_buy_hold": {
+      "sharpe": -0.7035596986508564,
+      "ci95": [
+        -1.3361,
+        -0.1266
+      ]
+    }
+  },
+  "buy_hold_sharpe": 0.8353451214793749,
+  "pbo": {
+    "n_configs": 17,
+    "pbo_by_path": [
+      0.5598,
+      0.5608,
+      0.1521,
+      0.2239,
+      0.5336
+    ],
+    "pbo_median": 0.5336441336441337,
+    "sharpe_train_median": 0.5641859233238529,
+    "sharpe_test_median": 0.22923686906329538,
+    "selected_share": {
+      "35:b3_long": 0.5214,
+      "36:pooled_cross": 0.0901,
+      "37:fold_mean": 0.0604,
+      "35:b3_both": 0.041,
+      "38:prob_risk_brake": 0.0398,
+      "38:risk_brake": 0.0394,
+      "36:pooled_base": 0.0305,
+      "35:b2_long": 0.0267,
+      "38:risk_no_brake": 0.0252,
+      "38:prob_no_brake": 0.0239,
+      "37:isotonic": 0.0208,
+      "35:b2_both": 0.0195,
+      "37:platt": 0.0194,
+      "38:equal_brake": 0.0188,
+      "38:prob_brake": 0.0102,
+      "38:prob_risk_no_brake": 0.0081,
+      "38:equal_no_brake": 0.0048
+    }
+  },
+  "dsr_final": {
+    "n_trials": 52,
+    "trial_sharpe_std_annual": 0.1569915861799118,
+    "dsr_median": 0.28804293445800416,
+    "dsr_min": 0.023151943140117155,
+    "dsr_max": 0.5154413812245439,
+    "sharpe_needed_annual": 0.35971379773066514
+  },
+  "psr_final_median": 0.6267551006915901,
+  "trial_list": [
+    "35:b2_both",
+    "35:b2_long",
+    "35:b3_both",
+    "35:b3_long",
+    "36:pooled_base",
+    "36:pooled_cross",
+    "37:fold_mean",
+    "37:platt",
+    "37:isotonic",
+    "38:equal_brake",
+    "38:equal_no_brake",
+    "38:prob_brake",
+    "38:prob_no_brake",
+    "38:risk_brake",
+    "38:risk_no_brake",
+    "38:prob_risk_brake",
+    "38:prob_risk_no_brake"
+  ],
+  "choices": {
+    "step35": "b3_both",
+    "step36": "pooled_cross",
+    "step37": "walk_forward",
+    "step38": "risk_brake"
+  },
+  "notes": [
+    "Chỉ dùng dữ liệu trước cv.oos_start_date. Dữ liệu 2023-2025 không được mở.",
+    "Danh sách 30 mã là Dow Jones hiện tại nên có thiên lệch sống sót; mua và giữ cũng hưởng thiên lệch này.",
+    "Phương sai Sharpe giữa các lần thử chỉ tính trên các cấu hình mới, vì các lần thử cũ chạy trên AAPL."
+  ]
+}

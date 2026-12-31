@@ -1,0 +1,9 @@
+{
+  "step": 35,
+  "configs": [
+    "b2_both",
+    "b2_long",
+    "b3_both",
+    "b3_long"
+  ]
+}

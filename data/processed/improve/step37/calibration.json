@@ -1,0 +1,146 @@
+{
+  "chosen": "walk_forward",
+  "labels": "b3_both",
+  "features": "cross",
+  "dow30_portfolio": {
+    "walk_forward": {
+      "barrier": "b3",
+      "kept_share": 0.4120616353971619,
+      "sharpe": 0.34950597188544014,
+      "sharpe_min": -0.049446709483397695,
+      "sharpe_max": 0.4506733846186805,
+      "sharpe_before_costs": 0.6236534981936175,
+      "appraisal_ratio": -0.20573479617795026,
+      "alpha_annual": -0.008647314544411519,
+      "alpha_t": -0.6528290540275049,
+      "beta": 0.1233547306260048,
+      "median_ticker_sharpe": 0.17710433860479668,
+      "tickers_positive": 21,
+      "turnover": 25.127876023110083,
+      "n_trades": 210.0,
+      "long_share": 0.941150022057077,
+      "median_cost_usd": 7569.555291458608,
+      "null_sharpe_median": 0.5085371551078393,
+      "null_appraisal_median": -0.331066590583152,
+      "p_sharpe": 0.9270729270729271,
+      "p_appraisal": 0.26973026973026976
+    },
+    "fold_mean": {
+      "barrier": "b3",
+      "kept_share": 0.5617650289302556,
+      "sharpe": 0.06017781252749411,
+      "sharpe_min": -0.27052800812447614,
+      "sharpe_max": 0.4868955933109561,
+      "sharpe_before_costs": 0.3611875472771857,
+      "appraisal_ratio": -0.39622507706560395,
+      "alpha_annual": -0.019943215400554267,
+      "alpha_t": -1.050178563230687,
+      "beta": 0.16344353159044023,
+      "median_ticker_sharpe": 0.1040884199665705,
+      "tickers_positive": 16,
+      "turnover": 37.15582444113513,
+      "n_trades": 311.0,
+      "long_share": 0.826781681411421,
+      "median_cost_usd": 10316.868826955466,
+      "null_sharpe_median": 0.4099586116296413,
+      "null_appraisal_median": -0.44716686786432064,
+      "p_sharpe": 0.995004995004995,
+      "p_appraisal": 0.4095904095904096
+    },
+    "platt": {
+      "barrier": "b3",
+      "kept_share": 0.20321352220907818,
+      "sharpe": -0.07385821354762713,
+      "sharpe_min": -0.763816638420793,
+      "sharpe_max": 0.5062074444551615,
+      "sharpe_before_costs": 0.1254230609847517,
+      "appraisal_ratio": -0.6070918443247497,
+      "alpha_annual": -0.018089750889943496,
+      "alpha_t": -1.4760410091709408,
+      "beta": 0.08802249545716388,
+      "median_ticker_sharpe": 0.014653506403197625,
+      "tickers_positive": 16,
+      "turnover": 14.252775682764002,
+      "n_trades": 118.0,
+      "long_share": 0.9744135297326786,
+      "median_cost_usd": 4017.4983265981723,
+      "null_sharpe_median": 0.4974251283542528,
+      "null_appraisal_median": -0.27001953206429263,
+      "p_sharpe": 1.0,
+      "p_appraisal": 0.9430569430569431
+    },
+    "isotonic": {
+      "barrier": "b3",
+      "kept_share": 0.34952129110336344,
+      "sharpe": 0.17389843243193884,
+      "sharpe_min": -0.05435171958824455,
+      "sharpe_max": 0.46382027529329345,
+      "sharpe_before_costs": 0.4183684175642036,
+      "appraisal_ratio": -0.38222436632113965,
+      "alpha_annual": -0.01382481473992333,
+      "alpha_t": -1.003319603084457,
+      "beta": 0.10715463299224699,
+      "median_ticker_sharpe": 0.17185089924112085,
+      "tickers_positive": 21,
+      "turnover": 21.655730596223567,
+      "n_trades": 182.0,
+      "long_share": 0.9620937393089293,
+      "median_cost_usd": 6344.049352763006,
+      "null_sharpe_median": 0.5163199069351693,
+      "null_appraisal_median": -0.30417014363502337,
+      "p_sharpe": 0.999000999000999,
+      "p_appraisal": 0.6833166833166833
+    }
+  },
+  "buy_hold_sharpe": 0.8353451214793749,
+  "thresholds": {
+    "walk_forward": {
+      "median": 0.495,
+      "std": 0.005163977794943228,
+      "splits_without_threshold": 0
+    },
+    "fold_mean": {
+      "median": 0.49000000000000005,
+      "std": 0.009096310083921791,
+      "splits_without_threshold": 0
+    },
+    "platt": {
+      "median": 0.5045000000000001,
+      "std": 0.09375980534803334,
+      "splits_without_threshold": 1
+    },
+    "isotonic": {
+      "median": 0.4970000000000001,
+      "std": 0.004785509262460855,
+      "splits_without_threshold": 1
+    }
+  },
+  "probability_quality_test": {
+    "Gốc": {
+      "brier": 0.24698,
+      "mean_prob": 0.4909,
+      "win_rate": 0.3513,
+      "calibration_error": 0.1396
+    },
+    "Platt": {
+      "brier": 0.22827,
+      "mean_prob": 0.3453,
+      "win_rate": 0.3513,
+      "calibration_error": 0.0243
+    },
+    "Isotonic": {
+      "brier": 0.22868,
+      "mean_prob": 0.3464,
+      "win_rate": 0.3513,
+      "calibration_error": 0.023
+    },
+    "Hằng số (tỷ lệ thắng của train)": {
+      "brier": 0.228
+    }
+  },
+  "breakeven_median": 0.3602205455456342,
+  "notes": [
+    "Hiệu chỉnh chỉ học từ dự báo OOF bên trong train.",
+    "walk_forward trùng với cấu hình đã chọn ở Bước 36, không tính là lần thử mới."
+  ]
+}

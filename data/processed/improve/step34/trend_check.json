@@ -1,0 +1,153 @@
+{
+  "n_permutations": 1000,
+  "aapl_2012_2022": {
+    "tbl": {
+      "sharpe": 0.4732,
+      "alpha_annual": 0.0173,
+      "beta": 0.0411,
+      "alpha_t": 0.9389,
+      "appraisal_ratio": 0.2783,
+      "turnover": 28.7631,
+      "n_trades": 473.5,
+      "long_share": 0.715
+    },
+    "long_leg": {
+      "sharpe": 0.6954,
+      "alpha_annual": 0.0186,
+      "beta": 0.0839,
+      "alpha_t": 1.2265,
+      "appraisal_ratio": 0.3443,
+      "turnover": 20.7494,
+      "n_trades": 341.5
+    },
+    "short_leg": {
+      "sharpe": -0.2783,
+      "alpha_annual": -0.0011,
+      "beta": -0.0398,
+      "alpha_t": -0.1145,
+      "appraisal_ratio": -0.0351,
+      "turnover": 7.9676,
+      "n_trades": 131.0
+    },
+    "kept_long": {
+      "sharpe": 0.6472,
+      "alpha_annual": 0.0141,
+      "beta": 0.1218,
+      "alpha_t": 0.7031,
+      "appraisal_ratio": 0.2176,
+      "turnover": 28.691,
+      "n_trades": 472.5
+    },
+    "long_all": {
+      "sharpe": 0.5661,
+      "alpha_annual": -0.0016,
+      "beta": 0.2352,
+      "alpha_t": -0.0653,
+      "appraisal_ratio": -0.0206,
+      "turnover": 51.3282,
+      "n_trades": 846.0
+    },
+    "buy_hold": {
+      "sharpe": 0.8791
+    },
+    "p_value": {
+      "random_side": 0.1399,
+      "random_event": 0.0599
+    },
+    "null_median": {
+      "random_side": 0.2992,
+      "random_event": 0.1494
+    }
+  },
+  "dow30_median_ticker": {
+    "tbl": {
+      "sharpe": -0.1746,
+      "alpha_annual": -0.0197,
+      "beta": 0.0329,
+      "alpha_t": -0.8892,
+      "appraisal_ratio": -0.3363,
+      "turnover": 32.3365,
+      "n_trades": 270.0,
+      "long_share": 0.6004
+    },
+    "long_leg": {
+      "sharpe": 0.1236,
+      "alpha_annual": -0.0048,
+      "beta": 0.0926,
+      "alpha_t": -0.3183,
+      "appraisal_ratio": -0.118,
+      "turnover": 18.9198,
+      "n_trades": 158.0
+    },
+    "short_leg": {
+      "sharpe": -0.6142,
+      "alpha_annual": -0.0105,
+      "beta": -0.0471,
+      "alpha_t": -0.9369,
+      "appraisal_ratio": -0.4175,
+      "turnover": 12.3044,
+      "n_trades": 102.5
+    },
+    "kept_long": {
+      "sharpe": 0.1603,
+      "alpha_annual": -0.0094,
+      "beta": 0.1508,
+      "alpha_t": -0.3872,
+      "appraisal_ratio": -0.1606,
+      "turnover": 32.2537,
+      "n_trades": 269.5
+    },
+    "long_all": {
+      "sharpe": 0.1418,
+      "alpha_annual": -0.027,
+      "beta": 0.2766,
+      "alpha_t": -0.9007,
+      "appraisal_ratio": -0.3591,
+      "turnover": 62.6803,
+      "n_trades": 523.0
+    },
+    "buy_hold": {
+      "sharpe": 0.5571
+    },
+    "p_value": {
+      "random_side": 0.8102,
+      "random_event": 0.6953
+    },
+    "tickers_with_p_below_5pct": {
+      "random_side": 1,
+      "random_event": 1
+    }
+  },
+  "dow30_portfolio": {
+    "tbl": {
+      "sharpe": -0.5797,
+      "alpha_annual": -0.0168,
+      "beta": 0.0214,
+      "alpha_t": -2.529,
+      "appraisal_ratio": -0.7827
+    },
+    "long_all": {
+      "sharpe": 0.20368522811308223,
+      "alpha_annual": -0.030580564496670164,
+      "beta": 0.2563276520341357,
+      "alpha_t": -2.7018227924425235,
+      "appraisal_ratio": -0.8442163891226541
+    },
+    "buy_hold": {
+      "sharpe": 0.8353451214793749
+    },
+    "p_value": {
+      "random_side": 0.5405,
+      "random_event": 0.4156
+    },
+    "null_median": {
+      "random_side": -0.5531,
+      "random_event": -0.6403
+    }
+  },
+  "notes": [
+    "Chỉ dùng dữ liệu trước 2023 và tín hiệu ngoài mẫu đã lưu của CPCV.",
+    "alpha, beta: hồi quy lợi suất ngày theo mua và giữ, t dùng sai số Newey-West 20 phiên.",
+    "Bước này là chẩn đoán, không thử cấu hình mới."
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "mode": "reduced",
+  "fingerprint": "3b9dc0ba1d55",
+  "n_configs": 24,
+  "n_blocks": 16,
+  "n_combinations": 12870,
+  "n_paths": 36,
+  "trading_days": 2224,
+  "pbo": {
+    "median": 0.5075,
+    "mean": 0.5323,
+    "min": 0.0667,
+    "max": 0.8657
+  },
+  "paths_with_pbo_below_5pct": 0,
+  "paths_with_pbo_at_least_50pct": 19,
+  "overfitting_ratio_median": 2.3301,
+  "paths_with_ratio_below_1_05": 0,
+  "sharpe_train_median": 0.935,
+  "sharpe_test_median": 0.3831,
+  "prob_loss_median": 0.1361,
+  "mean_config_correlation": 0.6202,
+  "ensemble_max_diff_vs_step15": 0.0,
+  "notes": [
+    "Overfitting ratio = trung vị của Sharpe train / Sharpe test của cấu hình được chọn. Đề không định nghĩa tỷ số này.",
+    "PBO chỉ đo rủi ro khi chọn giữa các cấu hình trong danh sách, không tính các phiên bản pipeline và siêu tham số đã thử trước đó.",
+    "Các path dùng chung dữ liệu nên không phải quan sát độc lập."
+  ],
+  "paths": [
+    {
+      "path_id": 0,
+      "n_combinations": 12870,
+      "pbo": 0.4012,
+      "prob_loss": 0.041,
+      "overfitting_ratio": 1.7124,
+      "sharpe_train_median": 1.1951,
+      "sharpe_test_median": 0.7242
+    },
+    {
+      "path_id": 1,
+      "n_combinations": 12870,
+      "pbo": 0.3545,
+      "prob_loss": 0.1258,
+      "overfitting_ratio": 1.927,
+      "sharpe_train_median": 0.8915,
+      "sharpe_test_median": 0.4595
+    },
+    {
+      "path_id": 2,
+      "n_combinations": 12870,
+      "pbo": 0.543,
+      "prob_loss": 0.273,
+      "overfitting_ratio": 3.4077,
+      "sharpe_train_median": 0.9647,
+      "sharpe_test_median": 0.2931
+    },
+    {
+      "path_id": 3,
+      "n_combinations": 12870,
+      "pbo": 0.0687,
+      "prob_loss": 0.0143,
+      "overfitting_ratio": 1.1814,
+      "sharpe_train_median": 1.1632,
+      "sharpe_test_median": 1.0005
+    },
+    {
+      "path_id": 4,
+      "n_combinations": 12870,
+      "pbo": 0.5986,
+      "prob_loss": 0.0593,
+      "overfitting_ratio": 2.0511,
+      "sharpe_train_median": 1.1144,
+      "sharpe_test_median": 0.5417
+    },
+    {
+      "path_id": 5,
+      "n_combinations": 12870,
+      "pbo": 0.3723,
+      "prob_loss": 0.3229,
+      "overfitting_ratio": 3.9017,
+      "sharpe_train_median": 0.6379,
+      "sharpe_test_median": 0.1832
+    },
+    {
+      "path_id": 6,
+      "n_combinations": 12870,
+      "pbo": 0.5294,
+      "prob_loss": 0.1803,
+      "overfitting_ratio": 2.6555,
+      "sharpe_train_median": 0.874,
+      "sharpe_test_median": 0.338
+    },
+    {
+      "path_id": 7,
+      "n_combinations": 12870,
+      "pbo": 0.7133,
+      "prob_loss": 0.076,
+      "overfitting_ratio": 2.0212,
+      "sharpe_train_median": 1.0167,
+      "sharpe_test_median": 0.5086
+    },
+    {
+      "path_id": 8,
+      "n_combinations": 12870,
+      "pbo": 0.0667,
+      "prob_loss": 0.016,
+      "overfitting_ratio": 1.0757,
+      "sharpe_train_median": 1.0923,
+      "sharpe_test_median": 1.0423
+    },
+    {
+      "path_id": 9,
+      "n_combinations": 12870,
+      "pbo": 0.2012,
+      "prob_loss": 0.0479,
+      "overfitting_ratio": 1.3597,
+      "sharpe_train_median": 0.8988,
+      "sharpe_test_median": 0.6888
+    },
+    {
+      "path_id": 10,
+      "n_combinations": 12870,
+      "pbo": 0.8099,
+      "prob_loss": 0.3389,
+      "overfitting_ratio": 4.76,
+      "sharpe_train_median": 0.7862,
+      "sharpe_test_median": 0.1653
+    },
+    {
+      "path_id": 11,
+      "n_combinations": 12870,
+      "pbo": 0.5005,
+      "prob_loss": 0.0431,
+      "overfitting_ratio": 2.2499,
+      "sharpe_train_median": 0.9847,
+      "sharpe_test_median": 0.453
+    },
+    {
+      "path_id": 12,
+      "n_combinations": 12870,
+      "pbo": 0.653,
+      "prob_loss": 0.1622,
+      "overfitting_ratio": 2.5883,
+      "sharpe_train_median": 0.9254,
+      "sharpe_test_median": 0.3743
+    },
+    {
+      "path_id": 13,
+      "n_combinations": 12870,
+      "pbo": 0.8256,
+      "prob_loss": 0.1967,
+      "overfitting_ratio": 2.7591,
+      "sharpe_train_median": 0.7796,
+      "sharpe_test_median": 0.273
+    },
+    {
+      "path_id": 14,
+      "n_combinations": 12870,
+      "pbo": 0.3754,
+      "prob_loss": 0.0021,
+      "overfitting_ratio": 1.3805,
+      "sharpe_train_median": 1.3241,
+      "sharpe_test_median": 0.9568
+    },
+    {
+      "path_id": 15,
+      "n_combinations": 12870,
+      "pbo": 0.4372,
+      "prob_loss": 0.2765,
+      "overfitting_ratio": 3.1735,
+      "sharpe_train_median": 0.5858,
+      "sharpe_test_median": 0.1731
+    },
+    {
+      "path_id": 16,
+      "n_combinations": 12870,
+      "pbo": 0.5145,
+      "prob_loss": 0.0972,
+      "overfitting_ratio": 2.3251,
+      "sharpe_train_median": 0.9565,
+      "sharpe_test_median": 0.432
+    },
+    {
+      "path_id": 17,
+      "n_combinations": 12870,
+      "pbo": 0.6292,
+      "prob_loss": 0.0828,
+      "overfitting_ratio": 2.0911,
+      "sharpe_train_median": 0.9726,
+      "sharpe_test_median": 0.4906
+    },
+    {
+      "path_id": 18,
+      "n_combinations": 12870,
+      "pbo": 0.4204,
+      "prob_loss": 0.3084,
+      "overfitting_ratio": 2.3351,
+      "sharpe_train_median": 0.8932,
+      "sharpe_test_median": 0.3918
+    },
+    {
+      "path_id": 19,
+      "n_combinations": 12870,
+      "pbo": 0.6407,
+      "prob_loss": 0.2412,
+      "overfitting_ratio": 2.8975,
+      "sharpe_train_median": 0.9335,
+      "sharpe_test_median": 0.3337
+    },
+    {
+      "path_id": 20,
+      "n_combinations": 12870,
+      "pbo": 0.7218,
+      "prob_loss": 0.0375,
+      "overfitting_ratio": 1.7966,
+      "sharpe_train_median": 1.0332,
+      "sharpe_test_median": 0.5795
+    },
+    {
+      "path_id": 21,
+      "n_combinations": 12870,
+      "pbo": 0.8559,
+      "prob_loss": 0.327,
+      "overfitting_ratio": 6.004,
+      "sharpe_train_median": 0.857,
+      "sharpe_test_median": 0.1511
+    },
+    {
+      "path_id": 22,
+      "n_combinations": 12870,
+      "pbo": 0.4914,
+      "prob_loss": 0.1355,
+      "overfitting_ratio": 2.8374,
+      "sharpe_train_median": 0.994,
+      "sharpe_test_median": 0.3574
+    },
+    {
+      "path_id": 23,
+      "n_combinations": 12870,
+      "pbo": 0.7053,
+      "prob_loss": 0.3801,
+      "overfitting_ratio": 6.677,
+      "sharpe_train_median": 0.8529,
+      "sharpe_test_median": 0.136
+    },
+    {
+      "path_id": 24,
+      "n_combinations": 12870,
+      "pbo": 0.6671,
+      "prob_loss": 0.2443,
+      "overfitting_ratio": 3.7799,
+      "sharpe_train_median": 0.8096,
+      "sharpe_test_median": 0.2377
+    },
+    {
+      "path_id": 25,
+      "n_combinations": 12870,
+      "pbo": 0.4116,
+      "prob_loss": 0.0375,
+      "overfitting_ratio": 1.5049,
+      "sharpe_train_median": 1.0306,
+      "sharpe_test_median": 0.7001
+    },
+    {
+      "path_id": 26,
+      "n_combinations": 12870,
+      "pbo": 0.4532,
+      "prob_loss": 0.3383,
+      "overfitting_ratio": 4.9854,
+      "sharpe_train_median": 0.85,
+      "sharpe_test_median": 0.1764
+    },
+    {
+      "path_id": 27,
+      "n_combinations": 12870,
+      "pbo": 0.647,
+      "prob_loss": 0.4639,
+      "overfitting_ratio": 16.3532,
+      "sharpe_train_median": 0.6225,
+      "sharpe_test_median": 0.0397
+    },
+    {
+      "path_id": 28,
+      "n_combinations": 12870,
+      "pbo": 0.8603,
+      "prob_loss": 0.2612,
+      "overfitting_ratio": 3.6498,
+      "sharpe_train_median": 0.6896,
+      "sharpe_test_median": 0.192
+    },
+    {
+      "path_id": 29,
+      "n_combinations": 12870,
+      "pbo": 0.294,
+      "prob_loss": 0.0123,
+      "overfitting_ratio": 1.52,
+      "sharpe_train_median": 0.9365,
+      "sharpe_test_median": 0.6168
+    },
+    {
+      "path_id": 30,
+      "n_combinations": 12870,
+      "pbo": 0.4754,
+      "prob_loss": 0.2532,
+      "overfitting_ratio": 3.4443,
+      "sharpe_train_median": 0.7228,
+      "sharpe_test_median": 0.2104
+    },
+    {
+      "path_id": 31,
+      "n_combinations": 12870,
+      "pbo": 0.3772,
+      "prob_loss": 0.0437,
+      "overfitting_ratio": 1.8573,
+      "sharpe_train_median": 1.094,
+      "sharpe_test_median": 0.5796
+    },
+    {
+      "path_id": 32,
+      "n_combinations": 12870,
+      "pbo": 0.8657,
+      "prob_loss": 0.1366,
+      "overfitting_ratio": 2.741,
+      "sharpe_train_median": 1.0207,
+      "sharpe_test_median": 0.3734
+    },
+    {
+      "path_id": 33,
+      "n_combinations": 12870,
+      "pbo": 0.4548,
+      "prob_loss": 0.2201,
+      "overfitting_ratio": 2.2476,
+      "sharpe_train_median": 0.7754,
+      "sharpe_test_median": 0.3582
+    },
+    {
+      "path_id": 34,
+      "n_combinations": 12870,
+      "pbo": 0.4813,
+      "prob_loss": 0.0433,
+      "overfitting_ratio": 1.8296,
+      "sharpe_train_median": 0.9799,
+      "sharpe_test_median": 0.5416
+    },
+    {
+      "path_id": 35,
+      "n_combinations": 12870,
+      "pbo": 0.7454,
+      "prob_loss": 0.0674,
+      "overfitting_ratio": 2.0037,
+      "sharpe_train_median": 0.9789,
+      "sharpe_test_median": 0.4954
+    }
+  ]
+}

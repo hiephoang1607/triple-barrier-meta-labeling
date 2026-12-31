@@ -1,0 +1,118 @@
+{
+  "oos_lock_summary": {
+    "oos_start_date": "2023-01-01",
+    "total_events": 1117,
+    "dev_events_kept": 856,
+    "boundary_purged_events": 0,
+    "oos_events_locked": 261,
+    "dev_date_range": [
+      "2014-03-04",
+      "2022-12-27"
+    ],
+    "oos_date_range": [
+      "2023-01-02",
+      "2025-11-30"
+    ],
+    "zero_boundary_overlap": true
+  },
+  "purged_cv_audit": {
+    "n_splits": 5,
+    "total_samples": 856,
+    "pct_embargo": 0.02,
+    "min_embargo_bars": 20,
+    "effective_embargo_size": 20,
+    "total_overlap_violations": 0,
+    "total_embargo_violations": 0,
+    "passed": true,
+    "folds": [
+      {
+        "fold": 0,
+        "n_train": 664,
+        "n_test": 172,
+        "n_purged_or_embargoed": 20,
+        "overlap_violations": 0,
+        "embargo_violations": 0,
+        "test_start": "2014-03-04",
+        "test_end": "2015-12-13"
+      },
+      {
+        "fold": 1,
+        "n_train": 665,
+        "n_test": 171,
+        "n_purged_or_embargoed": 20,
+        "overlap_violations": 0,
+        "embargo_violations": 0,
+        "test_start": "2015-12-14",
+        "test_end": "2017-12-10"
+      },
+      {
+        "fold": 2,
+        "n_train": 664,
+        "n_test": 171,
+        "n_purged_or_embargoed": 21,
+        "overlap_violations": 0,
+        "embargo_violations": 0,
+        "test_start": "2017-12-10",
+        "test_end": "2019-09-29"
+      },
+      {
+        "fold": 3,
+        "n_train": 663,
+        "n_test": 171,
+        "n_purged_or_embargoed": 22,
+        "overlap_violations": 0,
+        "embargo_violations": 0,
+        "test_start": "2019-09-19",
+        "test_end": "2021-06-15"
+      },
+      {
+        "fold": 4,
+        "n_train": 682,
+        "n_test": 171,
+        "n_purged_or_embargoed": 3,
+        "overlap_violations": 0,
+        "embargo_violations": 0,
+        "test_start": "2021-06-13",
+        "test_end": "2022-12-27"
+      }
+    ]
+  },
+  "standard_vs_purged_comparison": [
+    {
+      "n_splits_k": 3,
+      "std_kf_leaked_overlaps": 5,
+      "std_kf_log_loss": 0.73719,
+      "purged_kf_log_loss": 0.73958,
+      "std_kf_accuracy": 0.6584,
+      "purged_kf_accuracy": 0.677,
+      "leakage_gap_log_loss": 0.00239
+    },
+    {
+      "n_splits_k": 5,
+      "std_kf_leaked_overlaps": 11,
+      "std_kf_log_loss": 0.75388,
+      "purged_kf_log_loss": 0.7569,
+      "std_kf_accuracy": 0.6657,
+      "purged_kf_accuracy": 0.6705,
+      "leakage_gap_log_loss": 0.00302
+    },
+    {
+      "n_splits_k": 8,
+      "std_kf_leaked_overlaps": 19,
+      "std_kf_log_loss": 0.90093,
+      "purged_kf_log_loss": 0.9042,
+      "std_kf_accuracy": 0.6679,
+      "purged_kf_accuracy": 0.6578,
+      "leakage_gap_log_loss": 0.00327
+    },
+    {
+      "n_splits_k": 10,
+      "std_kf_leaked_overlaps": 18,
+      "std_kf_log_loss": 0.85219,
+      "purged_kf_log_loss": 0.90108,
+      "std_kf_accuracy": 0.6822,
+      "purged_kf_accuracy": 0.6758,
+      "leakage_gap_log_loss": 0.0489
+    }
+  ]
+}

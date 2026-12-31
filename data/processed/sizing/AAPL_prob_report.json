@@ -1,0 +1,151 @@
+{
+  "methods": {
+    "prob_half": "Xác suất, p0 = 0,5",
+    "prob_breakeven": "Xác suất, p0 hòa vốn"
+  },
+  "full_size_fraction": 0.083333,
+  "max_concurrent_positions": 12,
+  "step_size": 0.01,
+  "one_way_cost_bps": 5.0,
+  "period": {
+    "start": "2012-01-03",
+    "end": "2022-12-30",
+    "trading_days": 2768
+  },
+  "n_paths": 36,
+  "meta_trades": {
+    "mean_meta_prob": 0.4935,
+    "actual_win_rate": 0.3976
+  },
+  "size_statistics": {
+    "prob_half": {
+      "share_of_meta_trades_taken": 0.2341,
+      "median_size": 0.03,
+      "max_size": 0.16,
+      "share_with_negative_edge": 0.7327
+    },
+    "prob_breakeven": {
+      "share_of_meta_trades_taken": 0.9847,
+      "median_size": 0.06,
+      "max_size": 0.23,
+      "share_with_negative_edge": 0.0122
+    }
+  },
+  "summary": {
+    "fixed": {
+      "net_pnl": {
+        "median": 982.27,
+        "p05": 237.225,
+        "p95": 1617.3475
+      },
+      "sharpe": {
+        "median": 0.48065,
+        "p05": 0.116142,
+        "p95": 0.718167
+      },
+      "max_drawdown": {
+        "median": 0.005843,
+        "p05": 0.003615,
+        "p95": 0.008725
+      },
+      "annual_turnover": {
+        "median": 0.865679,
+        "p05": 0.610701,
+        "p95": 1.092694
+      },
+      "avg_gross_exposure": {
+        "median": 0.004549,
+        "p05": 0.003157,
+        "p95": 0.005596
+      },
+      "avg_active_bets": {
+        "median": 0.452673,
+        "p05": 0.314216,
+        "p95": 0.55681
+      }
+    },
+    "prob_half": {
+      "net_pnl": {
+        "median": 143.445,
+        "p05": -30.05,
+        "p95": 502.2975
+      },
+      "sharpe": {
+        "median": 0.395155,
+        "p05": -0.167931,
+        "p95": 0.771547
+      },
+      "max_drawdown": {
+        "median": 0.000689,
+        "p05": 0.000391,
+        "p95": 0.00139
+      },
+      "annual_turnover": {
+        "median": 0.045576,
+        "p05": 0.020157,
+        "p95": 0.134068
+      },
+      "avg_gross_exposure": {
+        "median": 0.00021,
+        "p05": 0.000105,
+        "p95": 0.000824
+      },
+      "avg_active_bets": {
+        "median": 0.080564,
+        "p05": 0.035314,
+        "p95": 0.254877
+      }
+    },
+    "prob_breakeven": {
+      "net_pnl": {
+        "median": 518.535,
+        "p05": 44.7525,
+        "p95": 1127.4275
+      },
+      "sharpe": {
+        "median": 0.415132,
+        "p05": 0.05362,
+        "p95": 0.817907
+      },
+      "max_drawdown": {
+        "median": 0.003435,
+        "p05": 0.001632,
+        "p95": 0.005741
+      },
+      "annual_turnover": {
+        "median": 0.452963,
+        "p05": 0.269137,
+        "p95": 0.686468
+      },
+      "avg_gross_exposure": {
+        "median": 0.002388,
+        "p05": 0.001439,
+        "p95": 0.003748
+      },
+      "avg_active_bets": {
+        "median": 0.437139,
+        "p05": 0.309158,
+        "p95": 0.555004
+      }
+    }
+  },
+  "versus_baseline": {
+    "prob_half": {
+      "paths_sharpe_above_baseline": 19,
+      "paths_pnl_above_baseline": 1,
+      "paths_with_loss": 6,
+      "median_sharpe_change": 0.0098
+    },
+    "prob_breakeven": {
+      "paths_sharpe_above_baseline": 16,
+      "paths_pnl_above_baseline": 3,
+      "paths_with_loss": 2,
+      "median_sharpe_change": -0.0145
+    }
+  },
+  "notes": [
+    "PnL thô phụ thuộc vào lượng vốn dùng, nên chưa kết luận được cách nào tốt hơn từ PnL thô.",
+    "Các path dùng chung dữ liệu nên không phải quan sát độc lập.",
+    "Bước làm tròn 0,01 được chọn từ phân phối size, trước khi xem PnL."
+  ]
+}

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Mật khẩu, API key
+.env
+.streamlit/secrets.toml
+
+# IDE, hệ điều hành
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.zip
+
+# Bảng đặc trưng 30 mã rất nặng, tạo lại bằng steps/step21_build_dow30_datasets.py
+*event_features_dev.parquet
+*event_features_oos.parquet
+
+# Dữ liệu giá Yahoo Finance: không phân phối lại
+data/raw/**
+!data/raw/.gitkeep
+*_ohlcv_cleaned.parquet
+*_ohlcv_volatility.parquet
+AAPL_backtest_oos_daily.parquet
+AAPL_backtest_oos_trades.parquet
+AAPL_cusum_events.parquet

@@ -1,0 +1,174 @@
+{
+  "overall_passed": true,
+  "n_checks_passed": 5,
+  "n_checks_total": 5,
+  "n_checks_inconclusive": 0,
+  "inconclusive_checks": [],
+  "checks": {
+    "1_label_permutation_sharpe_zero": {
+      "check_name": "1_label_permutation_sharpe_zero",
+      "passed": true,
+      "metrics": {
+        "original_oos_sharpe": 0.5673,
+        "permuted_mean_sharpe": -0.3984,
+        "permuted_std_sharpe": 0.7722,
+        "permuted_min_sharpe": -2.4665,
+        "permuted_max_sharpe": 0.5411,
+        "empirical_p_value": 0.0476,
+        "n_permutations": 20,
+        "max_mean_perm_sharpe_one_sided": 0.45
+      },
+      "details": "PASS: Sharpe sau hoán vị nhãn không dương bất thường, không phát hiện target leakage.",
+      "conclusive": true
+    },
+    "2_one_bar_feature_lag_stability": {
+      "check_name": "2_one_bar_feature_lag_stability",
+      "passed": true,
+      "metrics": {
+        "original_sharpe": 0.5673,
+        "lagged_1bar_sharpe": 1.0284,
+        "sharpe_delta": 0.4611,
+        "relative_sharpe_drop": -0.8128,
+        "min_baseline_sharpe": 0.15,
+        "original_n_trades": 261,
+        "lagged_n_trades": 261
+      },
+      "details": "Pass: Hiệu suất duy trì ổn định khi trễ toàn bộ feature thêm 1 bar.",
+      "conclusive": true
+    },
+    "3_top1_feature_ablation": {
+      "check_name": "3_top1_feature_ablation",
+      "passed": true,
+      "metrics": {
+        "top_feature_dropped": "tech_macd_hist_diff_20_50_10",
+        "top_feature_importance_share": 0.0402,
+        "full_model_sharpe": 0.5673,
+        "ablated_model_sharpe": 0.5673,
+        "relative_sharpe_drop": 0.0
+      },
+      "details": "Pass: Bỏ 'tech_macd_hist_diff_20_50_10' (4.0%) không làm sụp đổ chiến lược.",
+      "conclusive": true
+    },
+    "4_zero_train_test_interval_overlap": {
+      "check_name": "4_zero_train_test_interval_overlap",
+      "passed": true,
+      "metrics": {
+        "n_train_events": 856,
+        "n_test_events": 261,
+        "overlapping_pair_count": 0,
+        "leaked_train_sample_count": 0,
+        "embargo_violation_count": 0,
+        "train_max_t1": "2022-12-27 19:00:00-05:00",
+        "test_min_t0": "2023-01-02 19:00:00-05:00"
+      },
+      "details": "Pass: Không có bất kỳ chồng lấn [t0, t1] hoặc vi phạm Embargo nào giữa Train và Test.",
+      "conclusive": true
+    },
+    "5_scaler_fit_on_train_only": {
+      "check_name": "5_scaler_fit_on_train_only",
+      "passed": true,
+      "metrics": {
+        "n_train_expected": 856,
+        "n_transformers_inspected": 1,
+        "sample_count_mismatches": [],
+        "oos_perturbation_max_drift": 2.220446049250313e-16
+      },
+      "details": "Pass: Mọi scaler/transformer chỉ fit trên Train và bất biến trước nhiễu OOS.",
+      "conclusive": true
+    }
+  },
+  "purged_cv_internal_audit": {
+    "n_splits": 5,
+    "total_samples": 856,
+    "pct_embargo": 0.02,
+    "min_embargo_bars": 20,
+    "effective_embargo_size": 20,
+    "total_overlap_violations": 0,
+    "total_embargo_violations": 0,
+    "passed": true,
+    "folds": [
+      {
+        "fold": 0,
+        "n_train": 664,
+        "n_test": 172,
+        "n_purged_or_embargoed": 20,
+        "overlap_violations": 0,
+        "embargo_violations": 0,
+        "test_start": "2014-03-04",
+        "test_end": "2015-12-13"
+      },
+      {
+        "fold": 1,
+        "n_train": 665,
+        "n_test": 171,
+        "n_purged_or_embargoed": 20,
+        "overlap_violations": 0,
+        "embargo_violations": 0,
+        "test_start": "2015-12-14",
+        "test_end": "2017-12-10"
+      },
+      {
+        "fold": 2,
+        "n_train": 664,
+        "n_test": 171,
+        "n_purged_or_embargoed": 21,
+        "overlap_violations": 0,
+        "embargo_violations": 0,
+        "test_start": "2017-12-10",
+        "test_end": "2019-09-29"
+      },
+      {
+        "fold": 3,
+        "n_train": 663,
+        "n_test": 171,
+        "n_purged_or_embargoed": 22,
+        "overlap_violations": 0,
+        "embargo_violations": 0,
+        "test_start": "2019-09-19",
+        "test_end": "2021-06-15"
+      },
+      {
+        "fold": 4,
+        "n_train": 682,
+        "n_test": 171,
+        "n_purged_or_embargoed": 3,
+        "overlap_violations": 0,
+        "embargo_violations": 0,
+        "test_start": "2021-06-13",
+        "test_end": "2022-12-27"
+      }
+    ]
+  },
+  "oof_boundary_checks": {
+    "primary_oof": {
+      "check_name": "4_zero_train_test_interval_overlap",
+      "passed": true,
+      "metrics": {
+        "n_train_events": 856,
+        "n_test_events": 261,
+        "overlapping_pair_count": 0,
+        "leaked_train_sample_count": 0,
+        "embargo_violation_count": 0,
+        "train_max_t1": "2022-12-27 19:00:00-05:00",
+        "test_min_t0": "2023-01-02 19:00:00-05:00"
+      },
+      "details": "Pass: Không có bất kỳ chồng lấn [t0, t1] hoặc vi phạm Embargo nào giữa Train và Test.",
+      "conclusive": true
+    },
+    "meta_oof": {
+      "check_name": "4_zero_train_test_interval_overlap",
+      "passed": true,
+      "metrics": {
+        "n_train_events": 855,
+        "n_test_events": 261,
+        "overlapping_pair_count": 0,
+        "leaked_train_sample_count": 0,
+        "embargo_violation_count": 0,
+        "train_max_t1": "2022-12-21 19:00:00-05:00",
+        "test_min_t0": "2023-01-02 19:00:00-05:00"
+      },
+      "details": "Pass: Không có bất kỳ chồng lấn [t0, t1] hoặc vi phạm Embargo nào giữa Train và Test.",
+      "conclusive": true
+    }
+  }
+}

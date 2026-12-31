@@ -1,0 +1,13 @@
+{
+  "step": 38,
+  "configs": [
+    "equal_brake",
+    "equal_no_brake",
+    "prob_brake",
+    "prob_no_brake",
+    "risk_brake",
+    "risk_no_brake",
+    "prob_risk_brake",
+    "prob_risk_no_brake"
+  ]
+}

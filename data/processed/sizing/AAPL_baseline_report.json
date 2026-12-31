@@ -1,0 +1,53 @@
+{
+  "method": "fixed",
+  "position_fraction": 0.01,
+  "max_concurrent_positions": 12,
+  "one_way_cost_bps": 5.0,
+  "initial_capital": 100000.0,
+  "period": {
+    "start": "2012-01-03",
+    "end": "2022-12-30",
+    "trading_days": 2768
+  },
+  "n_paths": 36,
+  "summary": {
+    "net_pnl": {
+      "median": 982.27,
+      "p05": 237.225,
+      "p95": 1617.3475
+    },
+    "sharpe": {
+      "median": 0.48065,
+      "p05": 0.116142,
+      "p95": 0.718167
+    },
+    "max_drawdown": {
+      "median": 0.005843,
+      "p05": 0.003615,
+      "p95": 0.008725
+    },
+    "annual_turnover": {
+      "median": 0.865679,
+      "p05": 0.610701,
+      "p95": 1.092694
+    },
+    "avg_gross_exposure": {
+      "median": 0.004549,
+      "p05": 0.003157,
+      "p95": 0.005596
+    },
+    "avg_active_bets": {
+      "median": 0.452673,
+      "p05": 0.314216,
+      "p95": 0.55681
+    }
+  },
+  "paths_with_loss": 0,
+  "max_active_bets": 4,
+  "signals_not_traded": 0,
+  "notes": [
+    "Mỗi lệnh dùng 1 tỷ lệ cố định của vốn hiện có tại lúc vào lệnh, không phải của vốn ban đầu.",
+    "Các path dùng chung dữ liệu nên không phải quan sát độc lập.",
+    "Số lệnh đồng thời đếm lúc đóng cửa mỗi phiên."
+  ]
+}

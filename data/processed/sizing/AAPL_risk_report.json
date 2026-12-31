@@ -1,0 +1,325 @@
+{
+  "controls": {
+    "min_resize": 0.05,
+    "dd_soft_limit": 0.1,
+    "dd_hard_limit": 0.15,
+    "stress_scale": 12,
+    "max_concurrent_positions": 12
+  },
+  "period": {
+    "start": "2012-01-03",
+    "end": "2022-12-30",
+    "trading_days": 2768
+  },
+  "n_paths": 36,
+  "summary": {
+    "actual_off": {
+      "fixed": {
+        "median_net_pnl": 982.27,
+        "median_sharpe": 0.4807,
+        "median_max_drawdown": 0.005843,
+        "worst_max_drawdown": 0.011529,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 0.8657,
+        "max_active_bets": 4
+      },
+      "prob_half": {
+        "median_net_pnl": 143.44,
+        "median_sharpe": 0.3952,
+        "median_max_drawdown": 0.000689,
+        "worst_max_drawdown": 0.001801,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 0.0456,
+        "max_active_bets": 3
+      },
+      "prob_breakeven": {
+        "median_net_pnl": 518.53,
+        "median_sharpe": 0.4151,
+        "median_max_drawdown": 0.003435,
+        "worst_max_drawdown": 0.006339,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 0.453,
+        "max_active_bets": 4
+      },
+      "budget": {
+        "median_net_pnl": 4624.51,
+        "median_sharpe": 0.4107,
+        "median_max_drawdown": 0.02659,
+        "worst_max_drawdown": 0.050317,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 3.2488,
+        "max_active_bets": 4
+      },
+      "ef3m": {
+        "median_net_pnl": 5473.78,
+        "median_sharpe": 0.493,
+        "median_max_drawdown": 0.026123,
+        "worst_max_drawdown": 0.04784,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 3.5228,
+        "max_active_bets": 4
+      },
+      "dynamic_fixed": {
+        "median_net_pnl": 2093.77,
+        "median_sharpe": 0.4951,
+        "median_max_drawdown": 0.009817,
+        "worst_max_drawdown": 0.022039,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 2.8467,
+        "max_active_bets": 3
+      },
+      "dynamic_update": {
+        "median_net_pnl": 975.34,
+        "median_sharpe": 0.3028,
+        "median_max_drawdown": 0.010066,
+        "worst_max_drawdown": 0.018437,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 1.3909,
+        "max_active_bets": 4
+      }
+    },
+    "actual_on": {
+      "fixed": {
+        "median_net_pnl": 982.27,
+        "median_sharpe": 0.4807,
+        "median_max_drawdown": 0.005843,
+        "worst_max_drawdown": 0.011529,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 0.8657,
+        "max_active_bets": 4,
+        "paths_braked": 0,
+        "paths_stopped": 0,
+        "median_days_braked": 0.0
+      },
+      "prob_half": {
+        "median_net_pnl": 143.44,
+        "median_sharpe": 0.3952,
+        "median_max_drawdown": 0.000689,
+        "worst_max_drawdown": 0.001801,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 0.0456,
+        "max_active_bets": 3,
+        "paths_braked": 0,
+        "paths_stopped": 0,
+        "median_days_braked": 0.0
+      },
+      "prob_breakeven": {
+        "median_net_pnl": 518.53,
+        "median_sharpe": 0.4151,
+        "median_max_drawdown": 0.003435,
+        "worst_max_drawdown": 0.006339,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 0.453,
+        "max_active_bets": 4,
+        "paths_braked": 0,
+        "paths_stopped": 0,
+        "median_days_braked": 0.0
+      },
+      "budget": {
+        "median_net_pnl": 4624.51,
+        "median_sharpe": 0.4107,
+        "median_max_drawdown": 0.02659,
+        "worst_max_drawdown": 0.050317,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 3.2488,
+        "max_active_bets": 4,
+        "paths_braked": 0,
+        "paths_stopped": 0,
+        "median_days_braked": 0.0
+      },
+      "ef3m": {
+        "median_net_pnl": 5473.78,
+        "median_sharpe": 0.493,
+        "median_max_drawdown": 0.026123,
+        "worst_max_drawdown": 0.04784,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 3.5228,
+        "max_active_bets": 4,
+        "paths_braked": 0,
+        "paths_stopped": 0,
+        "median_days_braked": 0.0
+      },
+      "dynamic_fixed": {
+        "median_net_pnl": 2097.84,
+        "median_sharpe": 0.5023,
+        "median_max_drawdown": 0.0099,
+        "worst_max_drawdown": 0.021875,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 2.8318,
+        "max_active_bets": 3,
+        "paths_braked": 0,
+        "paths_stopped": 0,
+        "median_days_braked": 0.0
+      },
+      "dynamic_update": {
+        "median_net_pnl": 1149.51,
+        "median_sharpe": 0.3797,
+        "median_max_drawdown": 0.00918,
+        "worst_max_drawdown": 0.01762,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 1.2863,
+        "max_active_bets": 4,
+        "paths_braked": 0,
+        "paths_stopped": 0,
+        "median_days_braked": 0.0
+      }
+    },
+    "stress_off": {
+      "fixed": {
+        "median_net_pnl": 12196.36,
+        "median_sharpe": 0.48,
+        "median_max_drawdown": 0.068602,
+        "worst_max_drawdown": 0.130822,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 10.3861,
+        "max_active_bets": 4
+      },
+      "prob_half": {
+        "median_net_pnl": 1727.91,
+        "median_sharpe": 0.3951,
+        "median_max_drawdown": 0.008247,
+        "worst_max_drawdown": 0.02143,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 0.5468,
+        "max_active_bets": 3
+      },
+      "prob_breakeven": {
+        "median_net_pnl": 6274.97,
+        "median_sharpe": 0.4151,
+        "median_max_drawdown": 0.040597,
+        "worst_max_drawdown": 0.073728,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 5.435,
+        "max_active_bets": 4
+      },
+      "budget": {
+        "median_net_pnl": 35133.62,
+        "median_sharpe": 0.3581,
+        "median_max_drawdown": 0.244841,
+        "worst_max_drawdown": 0.429262,
+        "paths_drawdown_above_hard_limit": 34,
+        "median_annual_turnover": 34.4784,
+        "max_active_bets": 3
+      },
+      "ef3m": {
+        "median_net_pnl": 42094.12,
+        "median_sharpe": 0.4098,
+        "median_max_drawdown": 0.232244,
+        "worst_max_drawdown": 0.395079,
+        "paths_drawdown_above_hard_limit": 34,
+        "median_annual_turnover": 34.3703,
+        "max_active_bets": 3
+      },
+      "dynamic_fixed": {
+        "median_net_pnl": 27233.67,
+        "median_sharpe": 0.5011,
+        "median_max_drawdown": 0.114532,
+        "worst_max_drawdown": 0.227767,
+        "paths_drawdown_above_hard_limit": 7,
+        "median_annual_turnover": 33.6442,
+        "max_active_bets": 3
+      },
+      "dynamic_update": {
+        "median_net_pnl": 11398.96,
+        "median_sharpe": 0.3013,
+        "median_max_drawdown": 0.11538,
+        "worst_max_drawdown": 0.203743,
+        "paths_drawdown_above_hard_limit": 6,
+        "median_annual_turnover": 16.6984,
+        "max_active_bets": 4
+      }
+    },
+    "stress_on": {
+      "fixed": {
+        "median_net_pnl": 12196.36,
+        "median_sharpe": 0.48,
+        "median_max_drawdown": 0.068602,
+        "worst_max_drawdown": 0.125157,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 10.3299,
+        "max_active_bets": 4,
+        "paths_braked": 2,
+        "paths_stopped": 0,
+        "median_days_braked": 0.0
+      },
+      "prob_half": {
+        "median_net_pnl": 1727.91,
+        "median_sharpe": 0.3951,
+        "median_max_drawdown": 0.008247,
+        "worst_max_drawdown": 0.02143,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 0.5468,
+        "max_active_bets": 3,
+        "paths_braked": 0,
+        "paths_stopped": 0,
+        "median_days_braked": 0.0
+      },
+      "prob_breakeven": {
+        "median_net_pnl": 6274.97,
+        "median_sharpe": 0.4151,
+        "median_max_drawdown": 0.040597,
+        "worst_max_drawdown": 0.073728,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 5.435,
+        "max_active_bets": 4,
+        "paths_braked": 0,
+        "paths_stopped": 0,
+        "median_days_braked": 0.0
+      },
+      "budget": {
+        "median_net_pnl": 5976.8,
+        "median_sharpe": 0.1386,
+        "median_max_drawdown": 0.150082,
+        "worst_max_drawdown": 0.154403,
+        "paths_drawdown_above_hard_limit": 24,
+        "median_annual_turnover": 10.7117,
+        "max_active_bets": 4,
+        "paths_braked": 36,
+        "paths_stopped": 24,
+        "median_days_braked": 1758.0
+      },
+      "ef3m": {
+        "median_net_pnl": 6415.35,
+        "median_sharpe": 0.1446,
+        "median_max_drawdown": 0.150129,
+        "worst_max_drawdown": 0.180818,
+        "paths_drawdown_above_hard_limit": 31,
+        "median_annual_turnover": 10.5604,
+        "max_active_bets": 4,
+        "paths_braked": 36,
+        "paths_stopped": 31,
+        "median_days_braked": 1755.5
+      },
+      "dynamic_fixed": {
+        "median_net_pnl": 26530.19,
+        "median_sharpe": 0.4911,
+        "median_max_drawdown": 0.115527,
+        "worst_max_drawdown": 0.148856,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 32.6718,
+        "max_active_bets": 3,
+        "paths_braked": 20,
+        "paths_stopped": 0,
+        "median_days_braked": 115.0
+      },
+      "dynamic_update": {
+        "median_net_pnl": 13266.19,
+        "median_sharpe": 0.3163,
+        "median_max_drawdown": 0.105765,
+        "worst_max_drawdown": 0.147324,
+        "paths_drawdown_above_hard_limit": 0,
+        "median_annual_turnover": 14.3311,
+        "max_active_bets": 4,
+        "paths_braked": 19,
+        "paths_stopped": 0,
+        "median_days_braked": 32.0
+      }
+    }
+  },
+  "notes": [
+    "actual: vốn mỗi lệnh như Bước 25-28. stress: vốn mỗi lệnh nhân stress_scale, chỉ để thử phanh.",
+    "off: chưa kiểm soát. on: có ngưỡng đổi size và phanh drawdown.",
+    "Phanh không đóng lệnh đang mở của các cách size cố định, nên drawdown có thể vượt 15%.",
+    "Các path dùng chung dữ liệu nên không phải quan sát độc lập."
+  ]
+}

@@ -1,0 +1,7 @@
+﻿requirement,result,status
+Concurrent Probability Method,"Hai bản size theo xác suất, lấy trung bình các lệnh đang mở",Đạt
+EF3M và budgeting,"Cả hai cách, chỉ học từ quá khứ của từng path",Đạt
+Trung bình không quá 12 lệnh cùng mở,Trung bình cao nhất 0.45 lệnh,Đạt
+Kiểm soát turnover,"Ngưỡng đổi size 0.05, chỉ có tác dụng với size động",Đạt
+Drawdown không quá 15%,Tệ nhất 8.7% ở mức vốn thật,Đạt
+PnL tăng 25-40% so với size cố định 1%,"PnL thô 4/6 cách, cùng vốn 3/6, cùng rủi ro 0/6. Khoảng tin cậy trên 0 khi cùng rủi ro: 0/6",Không đạt ở cùng rủi ro

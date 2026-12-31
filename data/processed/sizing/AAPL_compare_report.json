@@ -1,0 +1,332 @@
+{
+  "period": {
+    "start": "2012-01-03",
+    "end": "2022-12-30",
+    "trading_days": 2768
+  },
+  "n_paths": 36,
+  "baseline_median_pnl": 982.27,
+  "target_gain": [
+    0.25,
+    0.4
+  ],
+  "deliverable_gain": 0.32,
+  "bootstrap": {
+    "n_bootstrap": 2000,
+    "bootstrap_block": 20,
+    "random_state": 42
+  },
+  "results": {
+    "prob_half": {
+      "raw": {
+        "median_scale": 1.0,
+        "max_scaled_exposure": 0.0225,
+        "median_pnl": 143.4417,
+        "gain": -0.7962,
+        "gain_ci_low": -1.9489,
+        "gain_ci_high": 0.2015,
+        "paths_above_baseline": 1.0,
+        "sharpe_change": 0.0098,
+        "sharpe_change_ci_low": -0.3735,
+        "sharpe_change_ci_high": 0.2873
+      },
+      "exposure": {
+        "median_scale": 19.0382,
+        "max_scaled_exposure": 0.9708,
+        "median_pnl": 1949.4305,
+        "gain": 1.159,
+        "gain_ci_low": -0.2245,
+        "gain_ci_high": 2.3934,
+        "paths_above_baseline": 29.0,
+        "sharpe_change": 0.0098,
+        "sharpe_change_ci_low": -0.3735,
+        "sharpe_change_ci_high": 0.2873
+      },
+      "risk": {
+        "median_scale": 6.032,
+        "max_scaled_exposure": 0.1614,
+        "median_pnl": 905.8847,
+        "gain": 0.0228,
+        "gain_ci_low": -0.8761,
+        "gain_ci_high": 0.6521,
+        "paths_above_baseline": 19.0,
+        "sharpe_change": 0.0098,
+        "sharpe_change_ci_low": -0.3735,
+        "sharpe_change_ci_high": 0.2873
+      }
+    },
+    "prob_breakeven": {
+      "raw": {
+        "median_scale": 1.0,
+        "max_scaled_exposure": 0.0424,
+        "median_pnl": 518.5303,
+        "gain": -0.4205,
+        "gain_ci_low": -0.9285,
+        "gain_ci_high": 0.0953,
+        "paths_above_baseline": 3.0,
+        "sharpe_change": -0.0145,
+        "sharpe_change_ci_low": -0.1169,
+        "sharpe_change_ci_high": 0.0954
+      },
+      "exposure": {
+        "median_scale": 1.8033,
+        "max_scaled_exposure": 0.079,
+        "median_pnl": 1010.1732,
+        "gain": 0.0249,
+        "gain_ci_low": -0.2228,
+        "gain_ci_high": 0.3751,
+        "paths_above_baseline": 20.0,
+        "sharpe_change": -0.0145,
+        "sharpe_change_ci_low": -0.1169,
+        "sharpe_change_ci_high": 0.0954
+      },
+      "risk": {
+        "median_scale": 1.7571,
+        "max_scaled_exposure": 0.0688,
+        "median_pnl": 922.1375,
+        "gain": -0.0318,
+        "gain_ci_low": -0.2886,
+        "gain_ci_high": 0.2468,
+        "paths_above_baseline": 16.0,
+        "sharpe_change": -0.0145,
+        "sharpe_change_ci_low": -0.1169,
+        "sharpe_change_ci_high": 0.0954
+      }
+    },
+    "budget": {
+      "raw": {
+        "median_scale": 1.0,
+        "max_scaled_exposure": 0.2816,
+        "median_pnl": 4624.5111,
+        "gain": 3.7711,
+        "gain_ci_low": -1.0759,
+        "gain_ci_high": 7.8714,
+        "paths_above_baseline": 35.0,
+        "sharpe_change": -0.0151,
+        "sharpe_change_ci_low": -0.1843,
+        "sharpe_change_ci_high": 0.1081
+      },
+      "exposure": {
+        "median_scale": 0.262,
+        "max_scaled_exposure": 0.0776,
+        "median_pnl": 1139.0492,
+        "gain": 0.2235,
+        "gain_ci_low": -0.3187,
+        "gain_ci_high": 0.6242,
+        "paths_above_baseline": 21.0,
+        "sharpe_change": -0.0151,
+        "sharpe_change_ci_low": -0.1843,
+        "sharpe_change_ci_high": 0.1081
+      },
+      "risk": {
+        "median_scale": 0.2116,
+        "max_scaled_exposure": 0.0673,
+        "median_pnl": 940.0995,
+        "gain": -0.0344,
+        "gain_ci_low": -0.4418,
+        "gain_ci_high": 0.2779,
+        "paths_above_baseline": 15.0,
+        "sharpe_change": -0.0151,
+        "sharpe_change_ci_low": -0.1843,
+        "sharpe_change_ci_high": 0.1081
+      }
+    },
+    "ef3m": {
+      "raw": {
+        "median_scale": 1.0,
+        "max_scaled_exposure": 0.3112,
+        "median_pnl": 5473.7801,
+        "gain": 4.484,
+        "gain_ci_low": -0.5743,
+        "gain_ci_high": 9.5504,
+        "paths_above_baseline": 35.0,
+        "sharpe_change": 0.019,
+        "sharpe_change_ci_low": -0.1449,
+        "sharpe_change_ci_high": 0.162
+      },
+      "exposure": {
+        "median_scale": 0.2314,
+        "max_scaled_exposure": 0.0737,
+        "median_pnl": 1263.2747,
+        "gain": 0.2698,
+        "gain_ci_low": -0.2144,
+        "gain_ci_high": 0.6809,
+        "paths_above_baseline": 28.0,
+        "sharpe_change": 0.019,
+        "sharpe_change_ci_low": -0.1449,
+        "sharpe_change_ci_high": 0.162
+      },
+      "risk": {
+        "median_scale": 0.1936,
+        "max_scaled_exposure": 0.0637,
+        "median_pnl": 1068.1815,
+        "gain": 0.0422,
+        "gain_ci_low": -0.3448,
+        "gain_ci_high": 0.3779,
+        "paths_above_baseline": 20.0,
+        "sharpe_change": 0.019,
+        "sharpe_change_ci_low": -0.1449,
+        "sharpe_change_ci_high": 0.162
+      }
+    },
+    "dynamic_fixed": {
+      "raw": {
+        "median_scale": 1.0,
+        "max_scaled_exposure": 0.1239,
+        "median_pnl": 2097.8349,
+        "gain": 1.1092,
+        "gain_ci_low": -0.687,
+        "gain_ci_high": 3.1555,
+        "paths_above_baseline": 34.0,
+        "sharpe_change": 0.0399,
+        "sharpe_change_ci_low": -0.4259,
+        "sharpe_change_ci_high": 0.5023
+      },
+      "exposure": {
+        "median_scale": 0.7952,
+        "max_scaled_exposure": 0.104,
+        "median_pnl": 1668.1922,
+        "gain": 0.6655,
+        "gain_ci_low": -0.768,
+        "gain_ci_high": 2.2665,
+        "paths_above_baseline": 33.0,
+        "sharpe_change": 0.0399,
+        "sharpe_change_ci_low": -0.4259,
+        "sharpe_change_ci_high": 0.5023
+      },
+      "risk": {
+        "median_scale": 0.5286,
+        "max_scaled_exposure": 0.0641,
+        "median_pnl": 1111.6899,
+        "gain": 0.0887,
+        "gain_ci_low": -1.0042,
+        "gain_ci_high": 1.2626,
+        "paths_above_baseline": 24.0,
+        "sharpe_change": 0.0399,
+        "sharpe_change_ci_low": -0.4259,
+        "sharpe_change_ci_high": 0.5023
+      }
+    },
+    "dynamic_update": {
+      "raw": {
+        "median_scale": 1.0,
+        "max_scaled_exposure": 0.0946,
+        "median_pnl": 1149.5068,
+        "gain": 0.2615,
+        "gain_ci_low": -0.3905,
+        "gain_ci_high": 0.9621,
+        "paths_above_baseline": 25.0,
+        "sharpe_change": -0.0892,
+        "sharpe_change_ci_low": -0.1804,
+        "sharpe_change_ci_high": 0.0403
+      },
+      "exposure": {
+        "median_scale": 0.6933,
+        "max_scaled_exposure": 0.0691,
+        "median_pnl": 872.7846,
+        "gain": -0.0939,
+        "gain_ci_low": -0.3871,
+        "gain_ci_high": 0.2336,
+        "paths_above_baseline": 13.0,
+        "sharpe_change": -0.0892,
+        "sharpe_change_ci_low": -0.1804,
+        "sharpe_change_ci_high": 0.0403
+      },
+      "risk": {
+        "median_scale": 0.6624,
+        "max_scaled_exposure": 0.0581,
+        "median_pnl": 740.0161,
+        "gain": -0.2092,
+        "gain_ci_low": -0.4484,
+        "gain_ci_high": 0.1016,
+        "paths_above_baseline": 10.0,
+        "sharpe_change": -0.0892,
+        "sharpe_change_ci_low": -0.1804,
+        "sharpe_change_ci_high": 0.0403
+      }
+    }
+  },
+  "methods_reaching_target": {
+    "raw": [
+      "budget",
+      "ef3m",
+      "dynamic_fixed",
+      "dynamic_update"
+    ],
+    "exposure": [
+      "prob_half",
+      "ef3m",
+      "dynamic_fixed"
+    ],
+    "risk": []
+  },
+  "methods_with_ci_above_zero": {
+    "raw": [],
+    "exposure": [],
+    "risk": []
+  },
+  "pbo": {
+    "n_configs": 7,
+    "n_combinations_per_path": 12870,
+    "pbo_median": 0.6904,
+    "pbo_p05": 0.2791,
+    "pbo_p95": 0.9001,
+    "overfitting_ratio_median": 1.8344,
+    "sharpe_train_median": 0.7858,
+    "sharpe_test_median": 0.4094,
+    "selected_share": {
+      "fixed": 0.096,
+      "prob_half": 0.2733,
+      "prob_breakeven": 0.044,
+      "budget": 0.0568,
+      "ef3m": 0.1818,
+      "dynamic_fixed": 0.3349,
+      "dynamic_update": 0.0131
+    },
+    "pbo_by_path": [
+      0.5267,
+      0.777,
+      0.3372,
+      0.5747,
+      0.4601,
+      0.5099,
+      0.6703,
+      0.7547,
+      0.7799,
+      0.6531,
+      0.9389,
+      0.7105,
+      0.3977,
+      0.8207,
+      0.8201,
+      0.7901,
+      0.8861,
+      0.2298,
+      0.5023,
+      0.8998,
+      0.8032,
+      0.8422,
+      0.7521,
+      0.7875,
+      0.8692,
+      0.4137,
+      0.4399,
+      0.2955,
+      0.3873,
+      0.5961,
+      0.1838,
+      0.8479,
+      0.3745,
+      0.9011,
+      0.4486,
+      0.7657
+    ]
+  },
+  "notes": [
+    "Mức tăng = trung vị chênh lệch PnL theo cặp path / PnL trung vị của baseline.",
+    "exposure và risk nhân lợi suất ngày với hệ số tính từ cả giai đoạn, chỉ dùng để so sánh.",
+    "max_scaled_exposure > 1 nghĩa là phải dùng đòn bẩy mới đạt cùng lượng vốn trung bình.",
+    "Khoảng tin cậy chưa hiệu chỉnh cho việc so 6 cách cùng lúc.",
+    "Chỉ dùng giai đoạn 2012-2022, dữ liệu 2023-2025 vẫn khóa."
+  ]
+}

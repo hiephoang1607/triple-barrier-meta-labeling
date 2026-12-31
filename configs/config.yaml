@@ -1,0 +1,380 @@
+data:
+  ticker: "AAPL"
+  start_date: "2012-01-01"
+  end_date: "2025-12-31"
+  interval: "1d"
+  timezone: "America/New_York"
+  raw_path: "PythonProject/Project/TBL/data/raw/AAPL_raw.parquet"
+  processed_path: "data/processed/AAPL_ohlcv_cleaned.parquet"
+  volatility_path: "data/processed/AAPL_ohlcv_volatility.parquet"
+  events_path: "data/processed/AAPL_cusum_events.parquet"
+  labels_path: "data/processed/AAPL_triple_barrier_labels.parquet"
+  concurrency_path: "data/processed/AAPL_concurrency.parquet"
+  weights_path: "data/processed/AAPL_sample_weights.parquet"
+  weights_meta_path: "data/processed/AAPL_weights_meta.json"
+  features_all_path: "data/processed/AAPL_features_all.parquet"
+  event_features_path: "data/processed/AAPL_event_features.parquet"
+  fracdiff_meta_path: "data/processed/AAPL_fracdiff_meta.json"
+  train_selected_path: "data/processed/AAPL_train_selected.parquet"
+  test_selected_path: "data/processed/AAPL_test_selected.parquet"
+  selection_report_path: "data/processed/AAPL_selection_report.json"
+  primary_oof_path: "data/processed/AAPL_primary_oof.parquet"
+  primary_model_path: "models/AAPL_primary_model.joblib"
+  cv_manifest_path: "data/processed/AAPL_cv_splits_manifest.json"
+  locked_dev_path: "data/processed/AAPL_locked_dev_dataset.parquet"
+  locked_oos_path: "data/processed/AAPL_locked_oos_dataset.parquet"
+  meta_oof_path: "data/processed/AAPL_meta_oof.parquet"
+  meta_oos_signals_path: "data/processed/AAPL_meta_oos_signals.parquet"
+  meta_model_path: "models/AAPL_meta_model.joblib"
+  meta_report_path: "data/processed/AAPL_meta_evaluation_report.json"
+  backtest_oos_daily_path: "data/processed/AAPL_backtest_oos_daily.parquet"
+  backtest_oos_trades_path: "data/processed/AAPL_backtest_oos_trades.parquet"
+  backtest_report_path: "data/processed/AAPL_backtest_report.json"
+  cpcv_dir: "data/processed/cpcv"                              # Kết quả từng lần chia (chạy tiếp được)
+  cpcv_audit_report_path: "data/processed/AAPL_cpcv_audit_report.json"
+  cpcv_pilot_report_path: "data/processed/AAPL_cpcv_pilot_report.json"
+  cpcv_reduced_report_path: "data/processed/AAPL_cpcv_reduced_report.json"
+  cpcv_full_report_path: "data/processed/AAPL_cpcv_full_report.json"
+  cpcv_path_table_path: "data/processed/AAPL_cpcv_path_results.csv"      # Bước 16: mỗi dòng một path
+  cpcv_path_report_path: "data/processed/AAPL_cpcv_path_report.json"
+  cscv_dir: "data/processed/cscv"                              # Bước 17: dự báo theo từng loại primary
+  cscv_config_table_path: "data/processed/AAPL_cscv_configs.csv"
+  cscv_report_path: "data/processed/AAPL_cscv_report.json"
+  embargo_dir: "data/processed/embargo"                        # Bước 18: các lượt đối chứng
+  embargo_table_path: "data/processed/AAPL_embargo_splits.csv" # Bước 18: mỗi dòng một lần chia
+  embargo_report_path: "data/processed/AAPL_embargo_report.json"
+  cpcv_summary_path: "data/processed/AAPL_cpcv_summary.json"   # Bước 19: số liệu tổng hợp của báo cáo
+
+volatility:
+  window: 20                  # Cửa sổ n cho Yang-Zhang (~20 ngày)
+  lookback_ewm: 100           # Cửa sổ lookback cho getDailyVol (AFML)
+  shift_periods: 1            # shift(1) để tránh lookahead bias
+  annualize: false            # Giữ độ đo vol theo ngày phục vụ đặt ngưỡng Barrier
+
+cusum:
+  vol_col: "vol_yang_zhang"   # Cột độ biến động đầu vào từ Bước 2
+  threshold_multiplier: 1.0   # Hệ số nhân k cho ngưỡng động h_t = k * σ_t
+  use_log_returns: true       # Dùng log-return để đồng nhất đơn vị với σ_YZ
+  min_vol: 1.0e-5             # Ngưỡng sàn volatility tối thiểu tránh nhiễu khi vol quá nhỏ
+
+triple_barrier:
+  vol_col: "vol_yang_zhang"   # Cột độ biến động σ tại t0
+  pt_mult: 2.0                # Hệ số chốt lời PT = 2.0 * σ (tỷ lệ 2:1)
+  sl_mult: 1.0                # Hệ số cắt lỗ SL = 1.0 * σ
+  vertical_days: 20           # Đường rào dọc = t0 + 20 ngày giao dịch
+  min_ret: 1.0e-5             # Ngưỡng target tối thiểu để xét sự kiện
+  vertical_barrier_zero: true # Gán nhãn 0 khi chạm rào dọc (timeout)
+  execution: "next_open"      # "next_open": vào Open[t0+1], rào theo High/Low, ưu tiên SL (khớp backtest Bước 11); "close": đường giá Close từ Close[t0]
+  timeout_warn_threshold: 0.50 # Cảnh báo nếu tỷ lệ timeout > 50%
+
+weights:
+  time_decay_last_w: 0.5      # clfLastW ∈ (-1, 1]: 1.0 = không suy giảm, 0.5 = mẫu cũ nhất còn 50% trọng số
+  normalize_weights: true     # Chuẩn hóa tổng trọng số bằng tổng số mẫu N
+  min_weight: 1.0e-8          # Sàn trọng số tối thiểu cho các mẫu còn hiệu lực
+
+features:
+  windows: [5, 10, 20, 50, 100]
+  macd_configs:
+    - [5, 13, 4]
+    - [8, 17, 5]
+    - [12, 26, 9]
+    - [19, 39, 9]
+    - [20, 50, 10]
+    - [26, 52, 9]
+    - [50, 100, 15]
+  fracdiff:
+    thres: 1.0e-4
+    adf_pvalue_thres: 0.05
+    d_grid: [0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.60, 0.70, 0.80, 0.90, 1.0]
+    calibration_end_date: "2022-12-31"   # Khóa giai đoạn OOS 2023-2025 khi tìm d_min
+  sadf:
+    min_window: 15
+    lookbacks: [30, 60, 100]
+  market_context:
+    spy_ticker: "SPY"
+    vix_ticker: "^VIX"
+    spy_cache_path: "data/raw/SPY_raw.parquet"
+    vix_cache_path: "data/raw/VIX_raw.parquet"
+  max_warmup_bars: 120
+
+cv:
+  oos_start_date: "2023-01-01"   # Khóa cứng giai đoạn OOS 2023-2025, không chạm tới khi tune
+  n_splits: 5
+  pct_embargo: 0.02           # >= 1% số quan sát (AFML Ch. 7)
+  min_embargo_bars: 20        # Cỡ horizon 20 ngày giao dịch
+  k_leakage_audit_grid: [3, 5, 8, 10]
+  random_state: 42
+
+selection:
+  train_end_date: "2022-12-31"  # Khóa chặt giai đoạn OOS 2023-2025
+  max_nan_ratio: 0.02           # Loại feature có > 2% NaN trên train
+  min_std: 1.0e-8               # Loại feature hằng số
+  max_dominant_ratio: 0.995     # Loại feature có > 99.5% giá trị giống hệt nhau
+  distance_metric: "hybrid"     # "correlation", "variation_of_information", hoặc "hybrid" (0.5*d_corr + 0.5*NVI)
+  max_num_clusters: 45          # Số cụm tối đa cho thuật toán ONC
+  onc_n_init: 10                # Số lần khởi tạo K-Means trong ONC
+  rf_n_estimators: 200          # Số cây RF cho Clustered MDI & MDA
+  sfi_n_estimators: 60          # Số cây RF cho SFI từng feature đơn lẻ
+  min_weight_fraction_leaf: 0.05
+  min_features: 20              # Ngưỡng dưới số feature giữ lại (yêu cầu 20-60)
+  max_features: 60              # Ngưỡng trên số feature giữ lại (yêu cầu 20-60)
+  target_features: 40           # Mục tiêu số feature chọn lọc
+  max_per_cluster: 2            # Số feature đại diện tối đa lấy từ 1 cụm
+  random_state: 42
+  nested_fold_selection: true   # Lặp lại chọn feature trên train của từng fold CV để OOF Bước 8/10 không bị selection bias
+
+primary_model:
+  random_state: 42
+  n_iter_search: 25              # Số tổ hợp Random Search trên PurgedKFold
+  model_family: "ensemble"       # "rf", "xgb", hoặc "ensemble" (kết hợp RF + XGB)
+  recall_threshold: 0.32         # Ngưỡng xác suất định hướng (-1/+1) thấp để ưu tiên Recall cao
+  min_target_recall: 0.65        # Ngưỡng kiểm tra tối thiểu cho Recall định hướng của Primary
+  max_selected_features: 40      # Giữ 20-60 feature, fit bộ chọn lọc bên trong từng fold train
+
+  rf:
+    n_estimators: 300
+    max_features_grid: ["sqrt", 1]
+    min_weight_fraction_leaf_grid: [0.03, 0.05, 0.07]
+    class_weight: "balanced_subsample"
+
+  xgb:
+    n_estimators: 600
+    max_depth_grid: [3, 4]
+    learning_rate_grid: [0.015, 0.02, 0.03]
+    subsample_grid: [0.6, 0.75, 0.85]
+    colsample_bytree_grid: [0.5, 0.7, 0.85]
+    reg_lambda_grid: [1.0, 2.0, 5.0]
+    early_stopping_rounds: 35
+    val_split_ratio: 0.15        # Tỷ lệ tách validation nội bộ (có purge) cho early stopping
+
+meta_model:
+  random_state: 42
+  n_iter_search: 20
+  max_selected_features: 45
+  weight_mode: "uniqueness_decay" # "uniqueness_decay" (bỏ ret_weight để xác suất không bị lệch) hoặc "sample_weight"
+  threshold_metric: "sharpe"     # "f1" hoặc "sharpe" — F1 ưu tiên nhận hết lệnh, không hợp với PT/SL 2:1
+  threshold_selection: "walk_forward" # "walk_forward" (trung vị ngưỡng chọn trên fold < k) hoặc "full_oof"
+  min_train_folds: 2
+  min_trades_ratio: 0.15         # Giữ tối thiểu 15% số lệnh khi chọn ngưỡng
+  min_threshold: 0.45
+  max_threshold: 0.90
+  threshold_grid_size: 91        # Bước 0.005
+  val_split_ratio: 0.15
+
+  xgb:
+    n_estimators: 500
+    max_depth_grid: [2, 3, 4]
+    learning_rate_grid: [0.015, 0.02, 0.03]
+    subsample_grid: [0.65, 0.80]
+    colsample_bytree_grid: [0.55, 0.75]
+    reg_lambda_grid: [1.5, 3.0, 5.0]
+    early_stopping_rounds: 30
+
+bet_sizing:
+  step_size: 0.05                # Rời rạc hóa kích thước lệnh theo AFML Mục 10.5 (Snippet 10.3)
+  average_active: true           # Trung bình hóa |size| giữa các lệnh ĐƯỢC GIỮ đang mở đồng thời (AFML Mục 10.4)
+  size_mode: "filter"            # "filter": meta chỉ lọc, lệnh giữ nhận size 1.0; "afml": 2*Phi(z)-1 (≈0.03 khi p≈0.5)
+
+backtest:
+  initial_capital: 100000.0      # Vốn ban đầu ($100,000)
+  commission_bps: 2.0            # Phí hoa hồng 2 bps mỗi chiều (0.02%)
+  slippage_bps: 3.0              # Trượt giá ước tính 3 bps mỗi chiều (0.03%) -> Tổng 5 bps/chiều
+  max_concurrent_positions: 3    # Giới hạn tối đa 3 vị thế mở đồng thời
+  max_leverage: 1.0              # Không dùng đòn bẩy (Gross Exposure <= 1.0x Equity)
+  use_bet_size: true             # Quy mô lệnh theo bet_size của Bước 10 (AFML Ch. 10)
+  annualization_factor: 252      # Số phiên giao dịch chuẩn mỗi năm
+  benchmark_sr: 0.0              # Ngưỡng SR* cho Probabilistic Sharpe Ratio (PSR)
+  extra_trials_count: 4          # Các phiên bản pipeline đã chạy & xem trên OOS trước đó: (1) meta F1 + sample_weight, (2) sửa meta, (3) sửa bet sizing, (4) bản có Sharpe OOS 0,13 trước lần chạy lại 31/12/2026. Cộng thêm nếu đã thử cấu hình khác
+leakage_audit:
+  # Bước 12 - đồng bộ với backtest Bước 11 để Sharpe audit so sánh được với Sharpe backtest
+  cost_bps: 5.0                  # Chi phí mỗi chiều = commission 2 + slippage 3 bps (trước đây mặc định 10)
+  use_production_model: true     # Audit 1-3 huấn luyện lại đúng Primary production thay vì RF mặc định
+  min_baseline_sharpe: 0.15      # Sharpe gốc <= ngưỡng này -> check 2 "không kết luận" thay vì FAIL
+  max_relative_sharpe_drop: 0.70
+  min_lagged_sharpe_floor: -0.25
+  n_permutations: 20
+  max_abs_perm_sharpe: 0.45
+  max_p_value: 0.10
+  random_state: 42
+
+cpcv:
+  # Bước 13-15 - Combinatorial Purged CV (AFML Ch. 12): 13 kiểm tra bộ chia, 14 = pilot, 15 = reduced
+  full:  {n_groups: 15, n_test_groups: 5}   # 3003 lần chia, 1001 paths
+  reduced: {n_groups: 10, n_test_groups: 3} # 120 lần chia, 36 paths (dùng cho bước 1.3 vì bản full quá lâu)
+  pilot: {n_groups: 6, n_test_groups: 2}    # 15 lần chia, 5 paths
+  purge_days: 5                 # Đệm thêm quanh hai phía mỗi khối test (phiên), ngoài phần nhãn chồng lấn
+  embargo_days: 1               # Cách ly thêm sau mỗi khối test (phiên), cộng dồn với purge_days
+  min_class_count: 10           # Bỏ lớp có ít hơn số mẫu này khỏi train (nhãn 0 chỉ có 3 sự kiện dev)
+  random_state: 42
+  n_jobs: null                  # Số lần chia chạy song song; null = số nhân CPU trừ 1
+  # Siêu tham số cố định, lấy từ models/AAPL_primary_model.joblib và AAPL_meta_model.joblib.
+  # Đã được tune trên toàn bộ dev ở Bước 8 và 10, KHÔNG tune lại trong từng lần chia.
+  primary_rf_params: {n_estimators: 300, max_features: "sqrt", min_weight_fraction_leaf: 0.03}
+  primary_xgb_params: {n_estimators: 600, max_depth: 3, learning_rate: 0.03, subsample: 0.6, colsample_bytree: 0.5, reg_lambda: 2.0, early_stopping_rounds: 35, optimal_n_estimators: 200}
+  meta_xgb_params: {n_estimators: 500, max_depth: 4, learning_rate: 0.03, subsample: 0.65, colsample_bytree: 0.75, reg_lambda: 3.0, early_stopping_rounds: 30, optimal_n_estimators: 15}
+
+cscv:
+  # Bước 17 - CSCV / PBO (AFML Ch. 11). Danh sách chốt TRƯỚC khi xem kết quả: 3 x 4 x 2 = 24 cấu hình.
+  # Đừng thêm bớt cấu hình sau khi đã xem PBO.
+  model_families: ["rf", "xgb", "ensemble"]
+  meta_thresholds: [0.45, 0.47, 0.49, 0.51]    # Phủ khoảng ngưỡng mà các lần chia ở Bước 15 tự chọn (0.45 - 0.515)
+  size_modes: ["filter", "confidence"]         # "filter": size đầy đủ; "confidence": size tăng theo mức vượt điểm hòa vốn
+  n_blocks: 16                                 # C(16, 8) = 12870 tổ hợp
+
+cscv_rate_check:
+  # Bước 33 - Phép thử bổ sung cho Bước 17: thay tỷ lệ thắng của từng lần chia bằng một tỷ lệ chung.
+  # Mục riêng, không sửa mục cscv ở trên. Kết quả chính vẫn là của Bước 17.
+  n_placebo: 20                 # Số lượt đối chứng: gán ngẫu nhiên tỷ lệ của lần chia này cho lần chia khác
+  random_state: 42
+  table_path: "data/processed/AAPL_cscv_rate_check_configs.csv"     # Mỗi dòng một cấu hình, trước và sau
+  path_table_path: "data/processed/AAPL_cscv_rate_check_paths.csv"  # Mỗi dòng một path, trước và sau
+  report_path: "data/processed/AAPL_cscv_rate_check_report.json"
+
+embargo_sensitivity:
+  # Bước 18 - So embargo gốc (cpcv.embargo_days) với embargo dài hơn, trên cấu hình N = 6, k = 2
+  mode: "pilot"
+  embargo_days: 20              # Phiên, vẫn cộng dồn với cpcv.purge_days
+  n_placebo: 20                 # Số lượt đối chứng: bỏ NGẪU NHIÊN cùng số mẫu train mà embargo dài hơn bỏ
+
+dow30:
+  # Bước 20 (2.1) - Đưa giá ngày của 30 cổ phiếu Dow Jones từ Project 1 (EDA) về định dạng OHLCV của TBL
+  # Đây là rổ HIỆN TẠI (từ 29/06/2026), không phải rổ theo từng thời điểm: kết quả lịch sử có survivorship bias.
+  tickers: [AAPL, AMGN, AMZN, AXP, BA, CAT, CRM, CSCO, CVX, DIS, GOOGL, GS, HD, HON, IBM,
+            JNJ, JPM, KO, MCD, MMM, MRK, MSFT, NKE, NVDA, PG, SHW, TRV, UNH, V, WMT]
+  snapshot_path: "data/raw/dow30_daily_clean.parquet"          # Bản chụp giá EDA đã chốt; có file này thì không đọc EDA nữa
+  eda_daily_path: "../EDA/data/processed/daily_clean.parquet"  # Chỉ dùng để tạo bản chụp khi chưa có
+  output_dir: "data/processed/dow30"                           # Mỗi mã một thư mục: dow30/CAT/CAT_ohlcv_cleaned.parquet
+  table_path: "data/processed/dow30/dow30_data_quality.csv"
+  report_path: "data/processed/dow30/dow30_data_report.json"
+  dataset_table_path: "data/processed/dow30/dow30_datasets.csv"       # Bước 21: số sự kiện dev / OOS từng mã
+  dataset_report_path: "data/processed/dow30/dow30_dataset_report.json"
+  max_price_diff: 1.0e-5        # Sai lệch tương đối tối đa cho phép giữa AAPL từ EDA và AAPL của TBL
+  extreme_return: 0.25          # Đánh dấu phiên biến động trên mức này để rà lỗi chia tách, spin-off
+  min_events_per_group: 30      # Bước 21: cảnh báo nếu một nhóm CPCV (cpcv.pilot, N = 6) có ít sự kiện dev hơn mức này
+  # Bước 22 (2.3) - Chạy thử CPCV trên vài mã, cấu hình cpcv.pilot (N = 6, k = 2) và siêu tham số của AAPL
+  trial_tickers: [AAPL, CAT, AMGN]
+  trial_table_path: "data/processed/dow30/dow30_trial_path_results.csv"   # Mỗi dòng một path của một mã
+  trial_report_path: "data/processed/dow30/dow30_trial_report.json"
+  # Bước 23 (2.4) - CPCV cho cả 30 mã, dùng lại các lần chia đã có của Bước 22
+  path_table_path: "data/processed/dow30/dow30_path_results.csv"          # 150 dòng: 30 mã x 5 paths
+  cpcv_report_path: "data/processed/dow30/dow30_cpcv_report.json"
+  # Bước 24 (2.5) - Tổng hợp 30 mã, so với AAPL và với mua và giữ
+  summary_path: "data/processed/dow30/dow30_summary.json"
+
+sizing:
+  # Bước 25-32 - Project 13: Bet sizing (AFML Ch. 10). Tách khỏi mục bet_sizing ở trên, vì sửa mục đó
+  # sẽ đổi mã của thư mục CPCV đã lưu và phải huấn luyện lại từ đầu.
+  mode: "reduced"               # Dùng 36 paths đã lưu của Bước 15
+  max_concurrent_positions: 12  # Theo đề: không quá 12 lệnh đồng thời
+  # Bước 25 (13.1) - Baseline: mọi lệnh dùng cùng một tỷ lệ vốn
+  baseline_fraction: 0.01       # 1% vốn hiện có tại lúc vào lệnh
+  baseline_table_path: "data/processed/sizing/AAPL_baseline_paths.csv"            # Mỗi dòng một path
+  baseline_returns_path: "data/processed/sizing/AAPL_baseline_daily_returns.parquet" # Lợi suất ngày, mỗi cột một path
+  baseline_report_path: "data/processed/sizing/AAPL_baseline_report.json"
+  # Bước 26 (13.2) - Size theo xác suất meta, size = 1 ứng với 1/12 vốn. Chốt TRƯỚC khi xem PnL
+  prob_methods: ["prob_half", "prob_breakeven"]  # p0 = 0,5 theo sách; p0 = điểm hòa vốn 1/3 của rào 2:1
+  prob_step_size: 0.01          # Size thực tế chỉ 0 - 0,22, bước 0,05 của sách sẽ làm tròn mất nhiều lệnh
+  prob_table_path: "data/processed/sizing/AAPL_prob_paths.csv"                    # Mỗi dòng: một cách, một path
+  prob_returns_path: "data/processed/sizing/AAPL_{method}_daily_returns.parquet"  # Mỗi cách một file
+  prob_report_path: "data/processed/sizing/AAPL_prob_report.json"
+  # Bước 27 (13.3) - Budgeting và EF3M, chỉ học từ quá khứ của từng path. Chốt TRƯỚC khi xem PnL
+  concurrency_methods: ["budget", "ef3m"]
+  size_step: 0.01               # Bước làm tròn size
+  ef3m_min_events: 100          # Chưa đủ số sự kiện này thì EF3M tạm dùng size của budgeting
+  ef3m_refit_every: 20          # Khớp lại phân phối sau mỗi 20 sự kiện
+  concurrency_table_path: "data/processed/sizing/AAPL_concurrency_paths.csv"      # Mỗi dòng: một cách, một path
+  concurrency_returns_path: "data/processed/sizing/AAPL_{method}_daily_returns.parquet"
+  concurrency_report_path: "data/processed/sizing/AAPL_concurrency_report.json"
+  # Bước 28 (13.4) - Size động: size = x / sqrt(w + x^2), x = giá dự báo - giá hiện tại, đo bằng sigma lúc vào lệnh.
+  # w chốt TRƯỚC khi xem PnL: lệnh chắc chắn chạm chốt lời (x = 2 sigma) nhận size 0,95 như ví dụ của sách
+  dynamic_methods: ["dynamic_fixed", "dynamic_update"]
+  dynamic_divergence: 2.0
+  dynamic_bet_size: 0.95
+  dynamic_table_path: "data/processed/sizing/AAPL_dynamic_paths.csv"              # Mỗi dòng: một cách, một path
+  dynamic_returns_path: "data/processed/sizing/AAPL_{method}_daily_returns.parquet"
+  dynamic_report_path: "data/processed/sizing/AAPL_dynamic_report.json"
+  # Bước 29 (13.5) - Kiểm soát rủi ro, áp cho mọi cách đặt size. Chốt TRƯỚC khi xem PnL
+  risk:
+    min_resize: 0.05            # Chỉ đổi size lệnh đang mở khi lệch hơn 0,05 (bước làm tròn trong ví dụ của sách)
+    dd_soft_limit: 0.10         # Drawdown vượt 10%: giảm dần size
+    dd_hard_limit: 0.15         # Drawdown tới 15%: ngừng mở lệnh
+    stress_scale: 12            # Bản thử phanh: vốn mỗi lệnh x12, tức size 1 = toàn bộ vốn, không đòn bẩy
+  risk_table_path: "data/processed/sizing/AAPL_risk_paths.csv"                    # Mỗi dòng: kịch bản, cách, path
+  risk_returns_path: "data/processed/sizing/AAPL_{method}_risk_daily_returns.parquet"  # Mức vốn thật, có kiểm soát
+  risk_report_path: "data/processed/sizing/AAPL_risk_report.json"
+  # Bước 30 (13.6) - So sánh với baseline 1%, dùng kết quả đã có kiểm soát rủi ro của Bước 29
+  compare:
+    target_gain: [0.25, 0.40]   # Mục tiêu của đề: PnL tăng 25-40% (mốc giao nộp 32%)
+    deliverable_gain: 0.32
+    n_bootstrap: 2000
+    bootstrap_block: 20         # Phiên, bằng thời gian giữ lệnh tối đa
+    random_state: 42
+  compare_table_path: "data/processed/sizing/AAPL_compare.csv"                    # Mỗi dòng: một cách, một góc nhìn
+  compare_report_path: "data/processed/sizing/AAPL_compare_report.json"
+  # Bước 31 (13.7) - Lặp lại trên 30 mã Dow Jones (150 paths của Bước 23), giữ nguyên MỌI tham số ở trên
+  dow30_table_path: "data/processed/sizing/dow30_sizing_paths.csv"                # Mỗi dòng: cách, mã, path
+  dow30_ticker_table_path: "data/processed/sizing/dow30_sizing_tickers.csv"       # Mỗi dòng: cách, mã (trung vị 5 path)
+  dow30_returns_path: "data/processed/sizing/dow30_{method}_daily_returns.parquet"
+  dow30_report_path: "data/processed/sizing/dow30_sizing_report.json"
+  # Bước 32 (13.8) - Kiểm tra cuối và tổng hợp, chỉ đọc kết quả đã lưu và giá trước 2023
+  requirement_table_path: "data/processed/sizing/requirement_check.csv"           # Đối chiếu yêu cầu của đề
+  outcome_table_path: "data/processed/sizing/size_vs_outcome.csv"                 # Size có đi cùng kết quả lệnh không
+  summary_path: "data/processed/sizing/sizing_summary.json"
+
+
+improve:
+  # Bước 34-39 - Cải tiến TBL. Mục riêng, KHÔNG sửa các mục ở trên, nên kết quả của Project 3, 13, 14 giữ nguyên.
+  # Mọi thiết kế, danh sách cấu hình và tiêu chí chọn dưới đây được chốt ngày 28/12/2026, TRƯỚC khi chạy bước 34.
+  # Chỉ dùng dữ liệu trước cv.oos_start_date. Dữ liệu 2023-2025 vẫn khóa.
+  output_dir: "data/processed/improve"
+  random_state: 42
+  # Tiêu chí chọn cấu hình ở bước 35-37: appraisal ratio của danh mục 30 mã (alpha / độ lệch chuẩn phần dư,
+  # sau khi trừ beta với danh mục mua và giữ cùng 30 mã), trung vị các path. Không chọn theo Sharpe, vì Sharpe
+  # trên dữ liệu 2016-2022 thưởng cho việc chỉ mua theo xu hướng tăng.
+  selection_metric: "appraisal_ratio"
+  min_kept_share: 0.15          # Chỉ chọn cấu hình vào ít nhất 15% số sự kiện, để "không giao dịch" không thắng nhờ bằng 0
+
+  trend_check:
+    # Bước 34 - Tách ảnh hưởng của xu hướng tăng, dùng tín hiệu CPCV đã lưu của Bước 15 và 23
+    n_permutations: 1000
+    newey_west_lags: 20         # Bằng thời gian giữ lệnh tối đa
+
+  side_labels:
+    # Bước 35 - Nhãn riêng cho lệnh mua và lệnh bán, nhãn 1 khi lệnh có lãi SAU PHÍ. 2 x 2 = 4 cấu hình
+    barriers: {b2: [2.0, 1.0], b3: [3.0, 1.5]}   # Rào cũ 2 sigma / 1 sigma và rào nới 3 sigma / 1,5 sigma
+    sides: ["both", "long"]     # both: chọn chiều có kỳ vọng sau phí cao hơn; long: chỉ mua
+    vertical_days: 20
+
+  pooled:
+    # Bước 36 - Một mô hình cho cả 30 mã, chia nhóm và purge theo ngày chung của mọi mã. 2 cấu hình
+    feature_sets: ["base", "cross"]     # cross: thêm hạng của mã trong rổ 30 mã tại cùng ngày
+    max_ticker_share: 0.5       # Bỏ đặc trưng có hơn 50% phương sai chỉ do khác biệt giữa các mã
+    cross_windows: [5, 20, 60, 120]
+
+  calibration:
+    # Bước 37 - Ngưỡng và hiệu chỉnh xác suất meta, dùng lại dự báo của bước 36. 4 cấu hình
+    #   walk_forward: cách cũ, trung vị ngưỡng tối ưu Sharpe | fold_mean: trung bình ngưỡng tối ưu của từng fold
+    #   platt, isotonic: hiệu chỉnh trên dự báo OOF của train, vào lệnh khi kỳ vọng sau phí > 0
+    methods: ["walk_forward", "fold_mean", "platt", "isotonic"]
+
+  portfolio:
+    # Bước 38 - Đặt size ở cấp danh mục 30 mã. 4 cách, cùng một tập lệnh
+    #   equal: size bằng nhau | prob: size theo xác suất đã hiệu chỉnh, gốc 0 tại điểm hòa vốn
+    #   risk: size tỷ lệ nghịch với volatility | prob_risk: kết hợp hai cách
+    methods: ["equal", "prob", "risk", "prob_risk"]
+    max_positions: 12           # Theo đề của Project 13
+    max_gross: 1.0              # Không đòn bẩy
+    prob_step: 0.01
+    risk_clip: [0.5, 2.0]       # Giới hạn hệ số volatility trung vị / volatility của lệnh
+    size_clip: 2.0              # Mọi cách được chuẩn hóa để size trung bình trên train bằng 1, tối đa 2 lần
+    dd_soft_limit: 0.10
+    dd_hard_limit: 0.15
+    brake_restart_days: 20      # Sau 20 phiên gần như dừng, mốc đỉnh vốn được đặt lại để giao dịch tiếp
+    brake_restart_level: 0.25   # 'Gần như dừng' là phanh cắt size còn tối đa 1/4: size giảm dần nên drawdown có thể kẹt ngay dưới 15%
+
+  overfit:
+    # Bước 39 - PBO và DSR trên mọi cấu hình đã thử ở bước 35-38
+    n_blocks: 16
+    n_bootstrap: 2000
+    bootstrap_block: 20
+    prior_trials: 35            # Đã thử trước đó: 4 phiên bản của Project 3, 24 cấu hình CSCV, 7 cách đặt size của Project 13

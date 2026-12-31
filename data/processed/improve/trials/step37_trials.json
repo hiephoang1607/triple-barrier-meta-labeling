@@ -1,0 +1,10 @@
+{
+  "step": 37,
+  "configs": [
+    "walk_forward",
+    "fold_mean",
+    "platt",
+    "isotonic"
+  ],
+  "duplicate_of_step36": "walk_forward"
+}
